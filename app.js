@@ -14,8 +14,7 @@ function renderTheme(){
  const dark=cfg.theme==='dark',button=$('theme');
  document.body.classList.toggle('dark',dark);
  const action=at(dark?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối',dark?'Switch to light theme':'Switch to dark theme');
- const icon=dark?'<path d="M20.5 13.3A8.6 8.6 0 0 1 10.7 3.5 8.6 8.6 0 1 0 20.5 13.3Z"/>':'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>';
- button.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>`;
+ button.innerHTML=`<span class="theme-icon" aria-hidden="true">${dark?'☾':'☀'}</span>`;
  button.ariaLabel=action;button.title=action;button.ariaPressed=String(dark);
 }
 function localize(){document.documentElement.lang=cfg.lang;renderTheme();document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));$('lang').textContent=cfg.lang==='vi'?'VI → EN':'EN → VI';setOptions('mode',modes.map(x=>[x,t(x)]),cfg.mode);setOptions('script',['natural','kana','both','ruby'].map(x=>[x,t(x)]),cfg.script);setOptions('direction',['forward','reverse'].map(x=>[x,t(x)]),cfg.direction);if(levelFiles.length)setOptions('level',levelFiles.map(file=>[file.slice(0,-5),file.slice(0,-5)]),cfg.level);else $('level').replaceChildren();if(data){let cats=unique([...data.categories.map(x=>x.id),...data.items.map(x=>x.category)]);setOptions('category',[['all',t('all')],...cats.map(x=>[x,categoryName(x)])],cfg.category);setOptions('form',[['all',t('all')],...data.forms.filter(x=>x.id!=='dictionary').map(x=>[x.id,loc(x.label)])],cfg.form);$('dataset').textContent=`${data.items.length} ${t('count')} · v${data.schemaVersion}`}else{$('dataset').textContent='';for(const id of ['category','form'])$(id).replaceChildren(new Option(t('all'),'all'))} }
