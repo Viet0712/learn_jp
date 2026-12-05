@@ -22492,6 +22492,4023 @@
       }
     },
     {
+      "id": "n5-course-extra-01-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "教師",
+        "kana": "きょうし"
+      },
+      "meaning": {
+        "vi": "Giáo viên (nghề nghiệp)",
+        "en": "Teacher (occupation)"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "看護師",
+        "kana": "かんごし"
+      },
+      "meaning": {
+        "vi": "Điều dưỡng",
+        "en": "Nurse"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "銀行員",
+        "kana": "ぎんこういん"
+      },
+      "meaning": {
+        "vi": "Nhân viên ngân hàng",
+        "en": "Bank employee"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "研究者",
+        "kana": "けんきゅうしゃ"
+      },
+      "meaning": {
+        "vi": "Nhà nghiên cứu",
+        "en": "Researcher"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "会社員",
+        "kana": "かいしゃいん"
+      },
+      "meaning": {
+        "vi": "Nhân viên công ty (nghề nghiệp)",
+        "en": "Office worker"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "留学生",
+        "kana": "りゅうがくせい"
+      },
+      "meaning": {
+        "vi": "Du học sinh",
+        "en": "International student"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "外国人",
+        "kana": "がいこくじん"
+      },
+      "meaning": {
+        "vi": "Người nước ngoài",
+        "en": "Foreigner"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "中国",
+        "kana": "ちゅうごく"
+      },
+      "meaning": {
+        "vi": "Trung Quốc",
+        "en": "China"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "韓国",
+        "kana": "かんこく"
+      },
+      "meaning": {
+        "vi": "Hàn Quốc",
+        "en": "South Korea"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "アメリカ",
+        "kana": "アメリカ"
+      },
+      "meaning": {
+        "vi": "Mỹ",
+        "en": "United States"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "イギリス",
+        "kana": "イギリス"
+      },
+      "meaning": {
+        "vi": "Anh",
+        "en": "United Kingdom"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "タイ",
+        "kana": "タイ"
+      },
+      "meaning": {
+        "vi": "Thái Lan",
+        "en": "Thailand"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "歳",
+        "kana": "さい"
+      },
+      "meaning": {
+        "vi": "Tuổi (hậu tố)",
+        "en": "Years old"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何",
+        "kana": "なに"
+      },
+      "meaning": {
+        "vi": "Cái gì",
+        "en": "What"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "誰",
+        "kana": "だれ"
+      },
+      "meaning": {
+        "vi": "Ai",
+        "en": "Who"
+      }
+    },
+    {
+      "id": "n5-course-extra-01-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "よろしくお願いします",
+        "kana": "よろしくおねがいします"
+      },
+      "meaning": {
+        "vi": "Mong được giúp đỡ, rất vui được làm quen",
+        "en": "Pleased to meet you"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "この",
+        "kana": "この"
+      },
+      "meaning": {
+        "vi": "Này (đứng trước danh từ)",
+        "en": "This (before a noun)"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "その",
+        "kana": "その"
+      },
+      "meaning": {
+        "vi": "Đó (đứng trước danh từ)",
+        "en": "That (before a noun)"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "あの",
+        "kana": "あの"
+      },
+      "meaning": {
+        "vi": "Kia (đứng trước danh từ)",
+        "en": "That over there (before a noun)"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "どの",
+        "kana": "どの"
+      },
+      "meaning": {
+        "vi": "Nào (đứng trước danh từ)",
+        "en": "Which (before a noun)"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ボールペン",
+        "kana": "ボールペン"
+      },
+      "meaning": {
+        "vi": "Bút bi",
+        "en": "Ballpoint pen"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "筆箱",
+        "kana": "ふでばこ"
+      },
+      "meaning": {
+        "vi": "Hộp bút",
+        "en": "Pencil case"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "定規",
+        "kana": "じょうぎ"
+      },
+      "meaning": {
+        "vi": "Thước kẻ",
+        "en": "Ruler"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "名刺",
+        "kana": "めいし"
+      },
+      "meaning": {
+        "vi": "Danh thiếp",
+        "en": "Business card"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "携帯電話",
+        "kana": "けいたいでんわ"
+      },
+      "meaning": {
+        "vi": "Điện thoại di động",
+        "en": "Mobile phone"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "パソコン",
+        "kana": "パソコン"
+      },
+      "meaning": {
+        "vi": "Máy tính cá nhân",
+        "en": "Personal computer"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "カメラ",
+        "kana": "カメラ"
+      },
+      "meaning": {
+        "vi": "Máy ảnh",
+        "en": "Camera"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "テレビ",
+        "kana": "テレビ"
+      },
+      "meaning": {
+        "vi": "Tivi",
+        "en": "Television"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ラジオ",
+        "kana": "ラジオ"
+      },
+      "meaning": {
+        "vi": "Radio",
+        "en": "Radio"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "チョコレート",
+        "kana": "チョコレート"
+      },
+      "meaning": {
+        "vi": "Sô-cô-la",
+        "en": "Chocolate"
+      }
+    },
+    {
+      "id": "n5-course-extra-02-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お土産",
+        "kana": "おみやげ"
+      },
+      "meaning": {
+        "vi": "Quà mang về từ chuyến đi",
+        "en": "Souvenir"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "こちら",
+        "kana": "こちら"
+      },
+      "meaning": {
+        "vi": "Phía này, đây (lịch sự)",
+        "en": "This way (polite)"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "そちら",
+        "kana": "そちら"
+      },
+      "meaning": {
+        "vi": "Phía đó (lịch sự)",
+        "en": "That way (polite)"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "あちら",
+        "kana": "あちら"
+      },
+      "meaning": {
+        "vi": "Phía kia (lịch sự)",
+        "en": "Over that way (polite)"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "会議室",
+        "kana": "かいぎしつ"
+      },
+      "meaning": {
+        "vi": "Phòng họp",
+        "en": "Meeting room"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "事務所",
+        "kana": "じむしょ"
+      },
+      "meaning": {
+        "vi": "Văn phòng",
+        "en": "Office"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "図書館",
+        "kana": "としょかん"
+      },
+      "meaning": {
+        "vi": "Thư viện",
+        "en": "Library"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "銀行",
+        "kana": "ぎんこう"
+      },
+      "meaning": {
+        "vi": "Ngân hàng",
+        "en": "Bank"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "郵便局",
+        "kana": "ゆうびんきょく"
+      },
+      "meaning": {
+        "vi": "Bưu điện",
+        "en": "Post office"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "喫茶店",
+        "kana": "きっさてん"
+      },
+      "meaning": {
+        "vi": "Quán cà phê",
+        "en": "Cafe"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "スーパー",
+        "kana": "スーパー"
+      },
+      "meaning": {
+        "vi": "Siêu thị",
+        "en": "Supermarket"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "コンビニ",
+        "kana": "コンビニ"
+      },
+      "meaning": {
+        "vi": "Cửa hàng tiện lợi",
+        "en": "Convenience store"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "エレベーター",
+        "kana": "エレベーター"
+      },
+      "meaning": {
+        "vi": "Thang máy",
+        "en": "Lift"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "エスカレーター",
+        "kana": "エスカレーター"
+      },
+      "meaning": {
+        "vi": "Thang cuốn",
+        "en": "Escalator"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "靴下",
+        "kana": "くつした"
+      },
+      "meaning": {
+        "vi": "Tất",
+        "en": "Socks"
+      }
+    },
+    {
+      "id": "n5-course-extra-03-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "万",
+        "kana": "まん"
+      },
+      "meaning": {
+        "vi": "Mười nghìn",
+        "en": "Ten thousand"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "勉強する",
+        "kana": "べんきょうする"
+      },
+      "meaning": {
+        "vi": "Học",
+        "en": "Study"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "始まる",
+        "kana": "はじまる"
+      },
+      "meaning": {
+        "vi": "Bắt đầu (sự việc)",
+        "en": "Begin"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "午前中",
+        "kana": "ごぜんちゅう"
+      },
+      "meaning": {
+        "vi": "Trong buổi sáng",
+        "en": "During the morning"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "夕方",
+        "kana": "ゆうがた"
+      },
+      "meaning": {
+        "vi": "Chiều tối",
+        "en": "Early evening"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "毎朝",
+        "kana": "まいあさ"
+      },
+      "meaning": {
+        "vi": "Mỗi sáng",
+        "en": "Every morning"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "毎晩",
+        "kana": "まいばん"
+      },
+      "meaning": {
+        "vi": "Mỗi tối",
+        "en": "Every night"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "今晩",
+        "kana": "こんばん"
+      },
+      "meaning": {
+        "vi": "Tối nay",
+        "en": "This evening"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一昨日",
+        "kana": "おととい"
+      },
+      "meaning": {
+        "vi": "Hôm kia",
+        "en": "The day before yesterday"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "火曜日",
+        "kana": "かようび"
+      },
+      "meaning": {
+        "vi": "Thứ ba",
+        "en": "Tuesday"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "水曜日",
+        "kana": "すいようび"
+      },
+      "meaning": {
+        "vi": "Thứ tư",
+        "en": "Wednesday"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "木曜日",
+        "kana": "もくようび"
+      },
+      "meaning": {
+        "vi": "Thứ năm",
+        "en": "Thursday"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何曜日",
+        "kana": "なんようび"
+      },
+      "meaning": {
+        "vi": "Thứ mấy",
+        "en": "What day of the week"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何時",
+        "kana": "なんじ"
+      },
+      "meaning": {
+        "vi": "Mấy giờ",
+        "en": "What time"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何分",
+        "kana": "なんぷん"
+      },
+      "meaning": {
+        "vi": "Mấy phút",
+        "en": "How many minutes"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "四時",
+        "kana": "よじ"
+      },
+      "meaning": {
+        "vi": "Bốn giờ",
+        "en": "Four o'clock"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-17",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "七時",
+        "kana": "しちじ"
+      },
+      "meaning": {
+        "vi": "Bảy giờ",
+        "en": "Seven o'clock"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-18",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "九時",
+        "kana": "くじ"
+      },
+      "meaning": {
+        "vi": "Chín giờ",
+        "en": "Nine o'clock"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-19",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一分",
+        "kana": "いっぷん"
+      },
+      "meaning": {
+        "vi": "Một phút",
+        "en": "One minute"
+      }
+    },
+    {
+      "id": "n5-course-extra-04-20",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "十分",
+        "kana": "じゅっぷん"
+      },
+      "meaning": {
+        "vi": "Mười phút",
+        "en": "Ten minutes"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "車",
+        "kana": "くるま"
+      },
+      "meaning": {
+        "vi": "Ô tô",
+        "en": "Car"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "タクシー",
+        "kana": "タクシー"
+      },
+      "meaning": {
+        "vi": "Taxi",
+        "en": "Taxi"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "空港",
+        "kana": "くうこう"
+      },
+      "meaning": {
+        "vi": "Sân bay",
+        "en": "Airport"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "バス停",
+        "kana": "バスてい"
+      },
+      "meaning": {
+        "vi": "Trạm xe buýt",
+        "en": "Bus stop"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "切符",
+        "kana": "きっぷ"
+      },
+      "meaning": {
+        "vi": "Vé",
+        "en": "Ticket"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "往復",
+        "kana": "おうふく"
+      },
+      "meaning": {
+        "vi": "Khứ hồi",
+        "en": "Round trip"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "片道",
+        "kana": "かたみち"
+      },
+      "meaning": {
+        "vi": "Một chiều",
+        "en": "One way"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "特急",
+        "kana": "とっきゅう"
+      },
+      "meaning": {
+        "vi": "Tàu tốc hành đặc biệt",
+        "en": "Limited express"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "普通",
+        "kana": "ふつう"
+      },
+      "meaning": {
+        "vi": "Tàu thường, bình thường",
+        "en": "Local train, ordinary"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二日",
+        "kana": "ふつか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng hai, hai ngày",
+        "en": "Second day, two days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "三日",
+        "kana": "みっか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng ba, ba ngày",
+        "en": "Third day, three days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "四日",
+        "kana": "よっか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng bốn, bốn ngày",
+        "en": "Fourth day, four days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "五日",
+        "kana": "いつか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng năm, năm ngày",
+        "en": "Fifth day, five days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "六日",
+        "kana": "むいか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng sáu, sáu ngày",
+        "en": "Sixth day, six days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "七日",
+        "kana": "なのか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng bảy, bảy ngày",
+        "en": "Seventh day, seven days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "八日",
+        "kana": "ようか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng tám, tám ngày",
+        "en": "Eighth day, eight days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-17",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "九日",
+        "kana": "ここのか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng chín, chín ngày",
+        "en": "Ninth day, nine days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-18",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "十日",
+        "kana": "とおか"
+      },
+      "meaning": {
+        "vi": "Ngày mồng mười, mười ngày",
+        "en": "Tenth day, ten days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-19",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "十四日",
+        "kana": "じゅうよっか"
+      },
+      "meaning": {
+        "vi": "Ngày mười bốn, mười bốn ngày",
+        "en": "Fourteenth day, fourteen days"
+      }
+    },
+    {
+      "id": "n5-course-extra-05-20",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二十日",
+        "kana": "はつか"
+      },
+      "meaning": {
+        "vi": "Ngày hai mươi, hai mươi ngày",
+        "en": "Twentieth day, twenty days"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "する",
+        "kana": "する"
+      },
+      "meaning": {
+        "vi": "Làm",
+        "en": "Do"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "勉強",
+        "kana": "べんきょう"
+      },
+      "meaning": {
+        "vi": "Việc học",
+        "en": "Study"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "パン",
+        "kana": "パン"
+      },
+      "meaning": {
+        "vi": "Bánh mì",
+        "en": "Bread"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "卵",
+        "kana": "たまご"
+      },
+      "meaning": {
+        "vi": "Trứng",
+        "en": "Egg"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "果物",
+        "kana": "くだもの"
+      },
+      "meaning": {
+        "vi": "Trái cây",
+        "en": "Fruit"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "りんご",
+        "kana": "りんご"
+      },
+      "meaning": {
+        "vi": "Táo",
+        "en": "Apple"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "みかん",
+        "kana": "みかん"
+      },
+      "meaning": {
+        "vi": "Quýt",
+        "en": "Mandarin orange"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "米",
+        "kana": "こめ"
+      },
+      "meaning": {
+        "vi": "Gạo",
+        "en": "Uncooked rice"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ご飯",
+        "kana": "ごはん"
+      },
+      "meaning": {
+        "vi": "Cơm, bữa ăn",
+        "en": "Cooked rice, meal"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "コーヒー",
+        "kana": "コーヒー"
+      },
+      "meaning": {
+        "vi": "Cà phê",
+        "en": "Coffee"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "紅茶",
+        "kana": "こうちゃ"
+      },
+      "meaning": {
+        "vi": "Trà đen",
+        "en": "Black tea"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ジュース",
+        "kana": "ジュース"
+      },
+      "meaning": {
+        "vi": "Nước hoa quả",
+        "en": "Juice"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ビール",
+        "kana": "ビール"
+      },
+      "meaning": {
+        "vi": "Bia",
+        "en": "Beer"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お酒",
+        "kana": "おさけ"
+      },
+      "meaning": {
+        "vi": "Rượu",
+        "en": "Alcohol"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "レストラン",
+        "kana": "レストラン"
+      },
+      "meaning": {
+        "vi": "Nhà hàng",
+        "en": "Restaurant"
+      }
+    },
+    {
+      "id": "n5-course-extra-06-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "いつも",
+        "kana": "いつも"
+      },
+      "meaning": {
+        "vi": "Luôn luôn",
+        "en": "Always"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ナイフ",
+        "kana": "ナイフ"
+      },
+      "meaning": {
+        "vi": "Dao ăn",
+        "en": "Knife"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "フォーク",
+        "kana": "フォーク"
+      },
+      "meaning": {
+        "vi": "Dĩa",
+        "en": "Fork"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "茶碗",
+        "kana": "ちゃわん"
+      },
+      "meaning": {
+        "vi": "Bát cơm",
+        "en": "Rice bowl"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "皿",
+        "kana": "さら"
+      },
+      "meaning": {
+        "vi": "Đĩa",
+        "en": "Plate"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "コップ",
+        "kana": "コップ"
+      },
+      "meaning": {
+        "vi": "Cốc",
+        "en": "Glass"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "カップ",
+        "kana": "カップ"
+      },
+      "meaning": {
+        "vi": "Tách",
+        "en": "Cup"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "包丁",
+        "kana": "ほうちょう"
+      },
+      "meaning": {
+        "vi": "Dao bếp",
+        "en": "Kitchen knife"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "プレゼント",
+        "kana": "プレゼント"
+      },
+      "meaning": {
+        "vi": "Quà tặng",
+        "en": "Present"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "花束",
+        "kana": "はなたば"
+      },
+      "meaning": {
+        "vi": "Bó hoa",
+        "en": "Bouquet"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お礼",
+        "kana": "おれい"
+      },
+      "meaning": {
+        "vi": "Lời cảm ơn",
+        "en": "Thanks"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "まだ",
+        "kana": "まだ"
+      },
+      "meaning": {
+        "vi": "Chưa, vẫn",
+        "en": "Not yet, still"
+      }
+    },
+    {
+      "id": "n5-course-extra-07-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "母語",
+        "kana": "ぼご"
+      },
+      "meaning": {
+        "vi": "Tiếng mẹ đẻ",
+        "en": "Mother tongue"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "いい",
+        "kana": "いい"
+      },
+      "meaning": {
+        "vi": "Tốt",
+        "en": "Good"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "悪い",
+        "kana": "わるい"
+      },
+      "meaning": {
+        "vi": "Xấu, không tốt",
+        "en": "Bad"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "易しい",
+        "kana": "やさしい"
+      },
+      "meaning": {
+        "vi": "Dễ",
+        "en": "Easy"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "面白い",
+        "kana": "おもしろい"
+      },
+      "meaning": {
+        "vi": "Thú vị",
+        "en": "Interesting"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "つまらない",
+        "kana": "つまらない"
+      },
+      "meaning": {
+        "vi": "Chán",
+        "en": "Boring"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "有名",
+        "kana": "ゆうめい"
+      },
+      "meaning": {
+        "vi": "Nổi tiếng",
+        "en": "Famous"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "白い",
+        "kana": "しろい"
+      },
+      "meaning": {
+        "vi": "Trắng",
+        "en": "White"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "黒い",
+        "kana": "くろい"
+      },
+      "meaning": {
+        "vi": "Đen",
+        "en": "Black"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "赤い",
+        "kana": "あかい"
+      },
+      "meaning": {
+        "vi": "Đỏ",
+        "en": "Red"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "青い",
+        "kana": "あおい"
+      },
+      "meaning": {
+        "vi": "Xanh lam",
+        "en": "Blue"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "甘い",
+        "kana": "あまい"
+      },
+      "meaning": {
+        "vi": "Ngọt",
+        "en": "Sweet"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "辛い",
+        "kana": "からい"
+      },
+      "meaning": {
+        "vi": "Cay",
+        "en": "Spicy"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-17",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "苦い",
+        "kana": "にがい"
+      },
+      "meaning": {
+        "vi": "Đắng",
+        "en": "Bitter"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-18",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "酸っぱい",
+        "kana": "すっぱい"
+      },
+      "meaning": {
+        "vi": "Chua",
+        "en": "Sour"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-19",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "塩辛い",
+        "kana": "しおからい"
+      },
+      "meaning": {
+        "vi": "Mặn",
+        "en": "Salty"
+      }
+    },
+    {
+      "id": "n5-course-extra-08-20",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "あまり",
+        "kana": "あまり"
+      },
+      "meaning": {
+        "vi": "Không lắm (kèm phủ định)",
+        "en": "Not very (with a negative)"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ダンス",
+        "kana": "ダンス"
+      },
+      "meaning": {
+        "vi": "Nhảy, khiêu vũ",
+        "en": "Dance"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "テニス",
+        "kana": "テニス"
+      },
+      "meaning": {
+        "vi": "Quần vợt",
+        "en": "Tennis"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "水泳",
+        "kana": "すいえい"
+      },
+      "meaning": {
+        "vi": "Môn bơi",
+        "en": "Swimming"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "漫画",
+        "kana": "まんが"
+      },
+      "meaning": {
+        "vi": "Truyện tranh",
+        "en": "Manga"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "小説",
+        "kana": "しょうせつ"
+      },
+      "meaning": {
+        "vi": "Tiểu thuyết",
+        "en": "Novel"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "歌手",
+        "kana": "かしゅ"
+      },
+      "meaning": {
+        "vi": "Ca sĩ",
+        "en": "Singer"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "歌詞",
+        "kana": "かし"
+      },
+      "meaning": {
+        "vi": "Lời bài hát",
+        "en": "Song lyrics"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ひらがな",
+        "kana": "ひらがな"
+      },
+      "meaning": {
+        "vi": "Chữ Hiragana",
+        "en": "Hiragana"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "カタカナ",
+        "kana": "カタカナ"
+      },
+      "meaning": {
+        "vi": "Chữ Katakana",
+        "en": "Katakana"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "チケット",
+        "kana": "チケット"
+      },
+      "meaning": {
+        "vi": "Vé",
+        "en": "Ticket"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "残念",
+        "kana": "ざんねん"
+      },
+      "meaning": {
+        "vi": "Tiếc",
+        "en": "Regrettable"
+      }
+    },
+    {
+      "id": "n5-course-extra-09-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "だから",
+        "kana": "だから"
+      },
+      "meaning": {
+        "vi": "Vì vậy",
+        "en": "Therefore"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "家",
+        "kana": "いえ"
+      },
+      "meaning": {
+        "vi": "Nhà",
+        "en": "House"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ベッド",
+        "kana": "ベッド"
+      },
+      "meaning": {
+        "vi": "Giường",
+        "en": "Bed"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "テーブル",
+        "kana": "テーブル"
+      },
+      "meaning": {
+        "vi": "Bàn",
+        "en": "Table"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "本棚",
+        "kana": "ほんだな"
+      },
+      "meaning": {
+        "vi": "Giá sách",
+        "en": "Bookshelf"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "冷蔵庫",
+        "kana": "れいぞうこ"
+      },
+      "meaning": {
+        "vi": "Tủ lạnh",
+        "en": "Refrigerator"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ポスト",
+        "kana": "ポスト"
+      },
+      "meaning": {
+        "vi": "Hòm thư",
+        "en": "Postbox"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "電池",
+        "kana": "でんち"
+      },
+      "meaning": {
+        "vi": "Pin",
+        "en": "Battery"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "男の子",
+        "kana": "おとこのこ"
+      },
+      "meaning": {
+        "vi": "Bé trai",
+        "en": "Boy"
+      }
+    },
+    {
+      "id": "n5-course-extra-10-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "女の子",
+        "kana": "おんなのこ"
+      },
+      "meaning": {
+        "vi": "Bé gái",
+        "en": "Girl"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何人",
+        "kana": "なんにん"
+      },
+      "meaning": {
+        "vi": "Bao nhiêu người",
+        "en": "How many people"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何枚",
+        "kana": "なんまい"
+      },
+      "meaning": {
+        "vi": "Bao nhiêu tờ, tấm",
+        "en": "How many flat objects"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何台",
+        "kana": "なんだい"
+      },
+      "meaning": {
+        "vi": "Bao nhiêu máy, xe",
+        "en": "How many machines or vehicles"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "何回",
+        "kana": "なんかい"
+      },
+      "meaning": {
+        "vi": "Bao nhiêu lần",
+        "en": "How many times"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "いくつ",
+        "kana": "いくつ"
+      },
+      "meaning": {
+        "vi": "Bao nhiêu cái",
+        "en": "How many items"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "四人",
+        "kana": "よにん"
+      },
+      "meaning": {
+        "vi": "Bốn người",
+        "en": "Four people"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "五人",
+        "kana": "ごにん"
+      },
+      "meaning": {
+        "vi": "Năm người",
+        "en": "Five people"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二枚",
+        "kana": "にまい"
+      },
+      "meaning": {
+        "vi": "Hai tờ, tấm",
+        "en": "Two flat objects"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二台",
+        "kana": "にだい"
+      },
+      "meaning": {
+        "vi": "Hai máy, xe",
+        "en": "Two machines or vehicles"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一本",
+        "kana": "いっぽん"
+      },
+      "meaning": {
+        "vi": "Một vật dài",
+        "en": "One long object"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二本",
+        "kana": "にほん"
+      },
+      "meaning": {
+        "vi": "Hai vật dài",
+        "en": "Two long objects"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "三本",
+        "kana": "さんぼん"
+      },
+      "meaning": {
+        "vi": "Ba vật dài",
+        "en": "Three long objects"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一冊",
+        "kana": "いっさつ"
+      },
+      "meaning": {
+        "vi": "Một quyển",
+        "en": "One bound volume"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-14",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二冊",
+        "kana": "にさつ"
+      },
+      "meaning": {
+        "vi": "Hai quyển",
+        "en": "Two bound volumes"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-15",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一匹",
+        "kana": "いっぴき"
+      },
+      "meaning": {
+        "vi": "Một con vật nhỏ",
+        "en": "One small animal"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-16",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二匹",
+        "kana": "にひき"
+      },
+      "meaning": {
+        "vi": "Hai con vật nhỏ",
+        "en": "Two small animals"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-17",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二時間",
+        "kana": "にじかん"
+      },
+      "meaning": {
+        "vi": "Hai giờ đồng hồ",
+        "en": "Two hours"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-18",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一か月",
+        "kana": "いっかげつ"
+      },
+      "meaning": {
+        "vi": "Một tháng",
+        "en": "One month"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-19",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一年",
+        "kana": "いちねん"
+      },
+      "meaning": {
+        "vi": "Một năm",
+        "en": "One year"
+      }
+    },
+    {
+      "id": "n5-course-extra-11-20",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ぐらい",
+        "kana": "ぐらい"
+      },
+      "meaning": {
+        "vi": "Khoảng",
+        "en": "About"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "風",
+        "kana": "かぜ"
+      },
+      "meaning": {
+        "vi": "Gió",
+        "en": "Wind"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "台風",
+        "kana": "たいふう"
+      },
+      "meaning": {
+        "vi": "Bão",
+        "en": "Typhoon"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "季節",
+        "kana": "きせつ"
+      },
+      "meaning": {
+        "vi": "Mùa",
+        "en": "Season"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "温度",
+        "kana": "おんど"
+      },
+      "meaning": {
+        "vi": "Nhiệt độ",
+        "en": "Temperature"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "気温",
+        "kana": "きおん"
+      },
+      "meaning": {
+        "vi": "Nhiệt độ không khí",
+        "en": "Air temperature"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "暖房",
+        "kana": "だんぼう"
+      },
+      "meaning": {
+        "vi": "Sưởi",
+        "en": "Heating"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "冷房",
+        "kana": "れいぼう"
+      },
+      "meaning": {
+        "vi": "Làm mát",
+        "en": "Air conditioning (cooling)"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "人が多い",
+        "kana": "ひとがおおい"
+      },
+      "meaning": {
+        "vi": "Đông người",
+        "en": "Crowded with people"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "人が少ない",
+        "kana": "ひとがすくない"
+      },
+      "meaning": {
+        "vi": "Ít người",
+        "en": "Few people"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "同じ",
+        "kana": "おなじ"
+      },
+      "meaning": {
+        "vi": "Giống nhau",
+        "en": "Same"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "どちらも",
+        "kana": "どちらも"
+      },
+      "meaning": {
+        "vi": "Cả hai",
+        "en": "Both"
+      }
+    },
+    {
+      "id": "n5-course-extra-12-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "より",
+        "kana": "より"
+      },
+      "meaning": {
+        "vi": "Hơn (mốc so sánh)",
+        "en": "Than"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "遊び",
+        "kana": "あそび"
+      },
+      "meaning": {
+        "vi": "Việc chơi",
+        "en": "Play"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "釣り",
+        "kana": "つり"
+      },
+      "meaning": {
+        "vi": "Câu cá",
+        "en": "Fishing"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "スキー",
+        "kana": "スキー"
+      },
+      "meaning": {
+        "vi": "Trượt tuyết",
+        "en": "Skiing"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "水着",
+        "kana": "みずぎ"
+      },
+      "meaning": {
+        "vi": "Đồ bơi",
+        "en": "Swimsuit"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "服",
+        "kana": "ふく"
+      },
+      "meaning": {
+        "vi": "Quần áo",
+        "en": "Clothes"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お菓子",
+        "kana": "おかし"
+      },
+      "meaning": {
+        "vi": "Bánh kẹo",
+        "en": "Sweets"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "アイスクリーム",
+        "kana": "アイスクリーム"
+      },
+      "meaning": {
+        "vi": "Kem",
+        "en": "Ice cream"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "カレー",
+        "kana": "カレー"
+      },
+      "meaning": {
+        "vi": "Cà ri",
+        "en": "Curry"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "定食",
+        "kana": "ていしょく"
+      },
+      "meaning": {
+        "vi": "Suất ăn cố định",
+        "en": "Set meal"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "喉",
+        "kana": "のど"
+      },
+      "meaning": {
+        "vi": "Cổ họng",
+        "en": "Throat"
+      }
+    },
+    {
+      "id": "n5-course-extra-13-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お腹が空く",
+        "kana": "おなかがすく"
+      },
+      "meaning": {
+        "vi": "Đói bụng",
+        "en": "Get hungry"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "止める",
+        "kana": "とめる"
+      },
+      "meaning": {
+        "vi": "Dừng một vật, xe",
+        "en": "Stop something"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "コピーする",
+        "kana": "コピーする"
+      },
+      "meaning": {
+        "vi": "Sao chụp",
+        "en": "Photocopy"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "答える",
+        "kana": "こたえる"
+      },
+      "meaning": {
+        "vi": "Trả lời",
+        "en": "Answer"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "待ち合わせ",
+        "kana": "まちあわせ"
+      },
+      "meaning": {
+        "vi": "Việc hẹn gặp",
+        "en": "Meeting arrangement"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "もう一度",
+        "kana": "もういちど"
+      },
+      "meaning": {
+        "vi": "Thêm một lần nữa",
+        "en": "Once more"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ちょっと",
+        "kana": "ちょっと"
+      },
+      "meaning": {
+        "vi": "Một chút",
+        "en": "A little"
+      }
+    },
+    {
+      "id": "n5-course-extra-14-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お願いします",
+        "kana": "おねがいします"
+      },
+      "meaning": {
+        "vi": "Làm ơn, nhờ bạn",
+        "en": "Please"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お父さん",
+        "kana": "おとうさん"
+      },
+      "meaning": {
+        "vi": "Bố (của người khác, hoặc gọi bố)",
+        "en": "Father (respectful)"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お母さん",
+        "kana": "おかあさん"
+      },
+      "meaning": {
+        "vi": "Mẹ (của người khác, hoặc gọi mẹ)",
+        "en": "Mother (respectful)"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お兄さん",
+        "kana": "おにいさん"
+      },
+      "meaning": {
+        "vi": "Anh trai (của người khác)",
+        "en": "Older brother (respectful)"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お姉さん",
+        "kana": "おねえさん"
+      },
+      "meaning": {
+        "vi": "Chị gái (của người khác)",
+        "en": "Older sister (respectful)"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "夫",
+        "kana": "おっと"
+      },
+      "meaning": {
+        "vi": "Chồng (của mình)",
+        "en": "My husband"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "妻",
+        "kana": "つま"
+      },
+      "meaning": {
+        "vi": "Vợ (của mình)",
+        "en": "My wife"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "息子",
+        "kana": "むすこ"
+      },
+      "meaning": {
+        "vi": "Con trai (của mình)",
+        "en": "My son"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "娘",
+        "kana": "むすめ"
+      },
+      "meaning": {
+        "vi": "Con gái (của mình)",
+        "en": "My daughter"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "祖父",
+        "kana": "そふ"
+      },
+      "meaning": {
+        "vi": "Ông (của mình)",
+        "en": "My grandfather"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "祖母",
+        "kana": "そぼ"
+      },
+      "meaning": {
+        "vi": "Bà (của mình)",
+        "en": "My grandmother"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "独身",
+        "kana": "どくしん"
+      },
+      "meaning": {
+        "vi": "Độc thân",
+        "en": "Single"
+      }
+    },
+    {
+      "id": "n5-course-extra-15-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "仕事をする",
+        "kana": "しごとをする"
+      },
+      "meaning": {
+        "vi": "Làm việc",
+        "en": "Work"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "乗り換える",
+        "kana": "のりかえる"
+      },
+      "meaning": {
+        "vi": "Chuyển tuyến, đổi xe",
+        "en": "Transfer"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "出る",
+        "kana": "でる"
+      },
+      "meaning": {
+        "vi": "Ra",
+        "en": "Leave"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "磨く",
+        "kana": "みがく"
+      },
+      "meaning": {
+        "vi": "Đánh, chải",
+        "en": "Brush, polish"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "歯",
+        "kana": "は"
+      },
+      "meaning": {
+        "vi": "Răng",
+        "en": "Tooth"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "髪",
+        "kana": "かみ"
+      },
+      "meaning": {
+        "vi": "Tóc",
+        "en": "Hair"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "耳",
+        "kana": "みみ"
+      },
+      "meaning": {
+        "vi": "Tai",
+        "en": "Ear"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "目",
+        "kana": "め"
+      },
+      "meaning": {
+        "vi": "Mắt",
+        "en": "Eye"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "鼻",
+        "kana": "はな"
+      },
+      "meaning": {
+        "vi": "Mũi",
+        "en": "Nose"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "口",
+        "kana": "くち"
+      },
+      "meaning": {
+        "vi": "Miệng",
+        "en": "Mouth"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "背",
+        "kana": "せ"
+      },
+      "meaning": {
+        "vi": "Chiều cao, lưng",
+        "en": "Height, back"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "順番",
+        "kana": "じゅんばん"
+      },
+      "meaning": {
+        "vi": "Thứ tự",
+        "en": "Order"
+      }
+    },
+    {
+      "id": "n5-course-extra-16-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "まず",
+        "kana": "まず"
+      },
+      "meaning": {
+        "vi": "Trước hết",
+        "en": "First"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "覚える",
+        "kana": "おぼえる"
+      },
+      "meaning": {
+        "vi": "Ghi nhớ",
+        "en": "Memorize"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "診察",
+        "kana": "しんさつ"
+      },
+      "meaning": {
+        "vi": "Khám bệnh",
+        "en": "Medical examination"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "喉が痛い",
+        "kana": "のどがいたい"
+      },
+      "meaning": {
+        "vi": "Đau họng",
+        "en": "Have a sore throat"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "咳",
+        "kana": "せき"
+      },
+      "meaning": {
+        "vi": "Ho",
+        "en": "Cough"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "頭痛",
+        "kana": "ずつう"
+      },
+      "meaning": {
+        "vi": "Đau đầu",
+        "en": "Headache"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お風呂",
+        "kana": "おふろ"
+      },
+      "meaning": {
+        "vi": "Việc tắm, bồn tắm",
+        "en": "Bath"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "上着",
+        "kana": "うわぎ"
+      },
+      "meaning": {
+        "vi": "Áo khoác ngoài",
+        "en": "Jacket"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "下着",
+        "kana": "したぎ"
+      },
+      "meaning": {
+        "vi": "Đồ lót",
+        "en": "Underwear"
+      }
+    },
+    {
+      "id": "n5-course-extra-17-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "期限",
+        "kana": "きげん"
+      },
+      "meaning": {
+        "vi": "Hạn",
+        "en": "Deadline"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "踊る",
+        "kana": "おどる"
+      },
+      "meaning": {
+        "vi": "Nhảy, múa",
+        "en": "Dance"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "描く",
+        "kana": "えがく"
+      },
+      "meaning": {
+        "vi": "Vẽ",
+        "en": "Draw"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "写真を撮る",
+        "kana": "しゃしんをとる"
+      },
+      "meaning": {
+        "vi": "Chụp ảnh",
+        "en": "Take photographs"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "楽器",
+        "kana": "がっき"
+      },
+      "meaning": {
+        "vi": "Nhạc cụ",
+        "en": "Musical instrument"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "美術館",
+        "kana": "びじゅつかん"
+      },
+      "meaning": {
+        "vi": "Bảo tàng mỹ thuật",
+        "en": "Art museum"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "博物館",
+        "kana": "はくぶつかん"
+      },
+      "meaning": {
+        "vi": "Bảo tàng",
+        "en": "Museum"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "動物園",
+        "kana": "どうぶつえん"
+      },
+      "meaning": {
+        "vi": "Vườn thú",
+        "en": "Zoo"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "免許",
+        "kana": "めんきょ"
+      },
+      "meaning": {
+        "vi": "Giấy phép",
+        "en": "License"
+      }
+    },
+    {
+      "id": "n5-course-extra-18-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "インターネット",
+        "kana": "インターネット"
+      },
+      "meaning": {
+        "vi": "Internet",
+        "en": "Internet"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "富士山",
+        "kana": "ふじさん"
+      },
+      "meaning": {
+        "vi": "Núi Phú Sĩ",
+        "en": "Mount Fuji"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "温泉",
+        "kana": "おんせん"
+      },
+      "meaning": {
+        "vi": "Suối nước nóng",
+        "en": "Hot spring"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "旅館",
+        "kana": "りょかん"
+      },
+      "meaning": {
+        "vi": "Nhà trọ kiểu Nhật",
+        "en": "Japanese inn"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ホテル",
+        "kana": "ホテル"
+      },
+      "meaning": {
+        "vi": "Khách sạn",
+        "en": "Hotel"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "経験",
+        "kana": "けいけん"
+      },
+      "meaning": {
+        "vi": "Kinh nghiệm",
+        "en": "Experience"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "登山",
+        "kana": "とざん"
+      },
+      "meaning": {
+        "vi": "Leo núi",
+        "en": "Mountain climbing"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "洗濯機",
+        "kana": "せんたくき"
+      },
+      "meaning": {
+        "vi": "Máy giặt",
+        "en": "Washing machine"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "掃除機",
+        "kana": "そうじき"
+      },
+      "meaning": {
+        "vi": "Máy hút bụi",
+        "en": "Vacuum cleaner"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "健康",
+        "kana": "けんこう"
+      },
+      "meaning": {
+        "vi": "Sức khỏe",
+        "en": "Health"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "調子",
+        "kana": "ちょうし"
+      },
+      "meaning": {
+        "vi": "Tình trạng",
+        "en": "Condition"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "だんだん",
+        "kana": "だんだん"
+      },
+      "meaning": {
+        "vi": "Dần dần",
+        "en": "Gradually"
+      }
+    },
+    {
+      "id": "n5-course-extra-19-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一度も",
+        "kana": "いちども"
+      },
+      "meaning": {
+        "vi": "Chưa một lần (kèm phủ định)",
+        "en": "Not even once (with a negative)"
+      }
+    },
+    {
+      "id": "n5-course-extra-20-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "知っている",
+        "kana": "しっている"
+      },
+      "meaning": {
+        "vi": "Biết (trạng thái)",
+        "en": "Know"
+      }
+    },
+    {
+      "id": "n5-course-extra-20-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "忘れ物",
+        "kana": "わすれもの"
+      },
+      "meaning": {
+        "vi": "Đồ bỏ quên",
+        "en": "Forgotten item"
+      }
+    },
+    {
+      "id": "n5-course-extra-20-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "どう",
+        "kana": "どう"
+      },
+      "meaning": {
+        "vi": "Thế nào",
+        "en": "How"
+      }
+    },
+    {
+      "id": "n5-course-extra-20-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "久しぶり",
+        "kana": "ひさしぶり"
+      },
+      "meaning": {
+        "vi": "Lâu rồi không gặp",
+        "en": "Long time no see"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "賛成",
+        "kana": "さんせい"
+      },
+      "meaning": {
+        "vi": "Tán thành",
+        "en": "Agreement"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "反対",
+        "kana": "はんたい"
+      },
+      "meaning": {
+        "vi": "Phản đối",
+        "en": "Opposition"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "理由",
+        "kana": "りゆう"
+      },
+      "meaning": {
+        "vi": "Lý do",
+        "en": "Reason"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "説明する",
+        "kana": "せつめいする"
+      },
+      "meaning": {
+        "vi": "Giải thích",
+        "en": "Explain"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "質問",
+        "kana": "しつもん"
+      },
+      "meaning": {
+        "vi": "Câu hỏi",
+        "en": "Question"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "発表",
+        "kana": "はっぴょう"
+      },
+      "meaning": {
+        "vi": "Trình bày, công bố",
+        "en": "Presentation"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "会議",
+        "kana": "かいぎ"
+      },
+      "meaning": {
+        "vi": "Cuộc họp",
+        "en": "Meeting"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "交通",
+        "kana": "こうつう"
+      },
+      "meaning": {
+        "vi": "Giao thông",
+        "en": "Traffic"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "物価",
+        "kana": "ぶっか"
+      },
+      "meaning": {
+        "vi": "Giá cả hàng hóa",
+        "en": "Prices"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "確か",
+        "kana": "たしか"
+      },
+      "meaning": {
+        "vi": "Nếu nhớ đúng, chắc là",
+        "en": "If I remember correctly"
+      }
+    },
+    {
+      "id": "n5-course-extra-21-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "本当に",
+        "kana": "ほんとうに"
+      },
+      "meaning": {
+        "vi": "Thật sự",
+        "en": "Really"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ズボン",
+        "kana": "ズボン"
+      },
+      "meaning": {
+        "vi": "Quần dài",
+        "en": "Trousers"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "スカート",
+        "kana": "スカート"
+      },
+      "meaning": {
+        "vi": "Váy",
+        "en": "Skirt"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "セーター",
+        "kana": "セーター"
+      },
+      "meaning": {
+        "vi": "Áo len",
+        "en": "Sweater"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "ネクタイ",
+        "kana": "ネクタイ"
+      },
+      "meaning": {
+        "vi": "Cà vạt",
+        "en": "Tie"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "着物",
+        "kana": "きもの"
+      },
+      "meaning": {
+        "vi": "Kimono",
+        "en": "Kimono"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "背広",
+        "kana": "せびろ"
+      },
+      "meaning": {
+        "vi": "Bộ com-lê nam",
+        "en": "Men's suit"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "布団",
+        "kana": "ふとん"
+      },
+      "meaning": {
+        "vi": "Chăn, đệm futon",
+        "en": "Futon bedding"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "押し入れ",
+        "kana": "おしいれ"
+      },
+      "meaning": {
+        "vi": "Tủ âm tường",
+        "en": "Built-in closet"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "居間",
+        "kana": "いま"
+      },
+      "meaning": {
+        "vi": "Phòng sinh hoạt chung",
+        "en": "Living room"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "寝室",
+        "kana": "しんしつ"
+      },
+      "meaning": {
+        "vi": "Phòng ngủ",
+        "en": "Bedroom"
+      }
+    },
+    {
+      "id": "n5-course-extra-22-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "不動産屋",
+        "kana": "ふどうさんや"
+      },
+      "meaning": {
+        "vi": "Cửa hàng môi giới nhà đất",
+        "en": "Estate agency"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "交番",
+        "kana": "こうばん"
+      },
+      "meaning": {
+        "vi": "Đồn cảnh sát nhỏ",
+        "en": "Police box"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "駐車場",
+        "kana": "ちゅうしゃじょう"
+      },
+      "meaning": {
+        "vi": "Bãi đỗ xe",
+        "en": "Car park"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "駅前",
+        "kana": "えきまえ"
+      },
+      "meaning": {
+        "vi": "Trước ga",
+        "en": "In front of the station"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "向かい",
+        "kana": "むかい"
+      },
+      "meaning": {
+        "vi": "Đối diện",
+        "en": "Opposite"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "曲がり角",
+        "kana": "まがりかど"
+      },
+      "meaning": {
+        "vi": "Góc rẽ",
+        "en": "Turning corner"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二つ目",
+        "kana": "ふたつめ"
+      },
+      "meaning": {
+        "vi": "Cái, chỗ thứ hai",
+        "en": "The second one"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "次",
+        "kana": "つぎ"
+      },
+      "meaning": {
+        "vi": "Tiếp theo",
+        "en": "Next"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "道路",
+        "kana": "どうろ"
+      },
+      "meaning": {
+        "vi": "Đường giao thông",
+        "en": "Road"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "注意",
+        "kana": "ちゅうい"
+      },
+      "meaning": {
+        "vi": "Chú ý",
+        "en": "Caution"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "渡り方",
+        "kana": "わたりかた"
+      },
+      "meaning": {
+        "vi": "Cách băng qua",
+        "en": "How to cross"
+      }
+    },
+    {
+      "id": "n5-course-extra-23-13",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "通り",
+        "kana": "とおり"
+      },
+      "meaning": {
+        "vi": "Phố, đường phố",
+        "en": "Street"
+      }
+    },
+    {
+      "id": "n5-course-extra-24-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "手伝い",
+        "kana": "てつだい"
+      },
+      "meaning": {
+        "vi": "Sự giúp đỡ",
+        "en": "Help"
+      }
+    },
+    {
+      "id": "n5-course-extra-24-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "片付ける",
+        "kana": "かたづける"
+      },
+      "meaning": {
+        "vi": "Dọn gọn",
+        "en": "Tidy up"
+      }
+    },
+    {
+      "id": "n5-course-extra-24-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "運ぶ",
+        "kana": "はこぶ"
+      },
+      "meaning": {
+        "vi": "Vận chuyển",
+        "en": "Carry, transport"
+      }
+    },
+    {
+      "id": "n5-course-extra-24-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "お世話",
+        "kana": "おせわ"
+      },
+      "meaning": {
+        "vi": "Sự chăm sóc, giúp đỡ",
+        "en": "Care, assistance"
+      }
+    },
+    {
+      "id": "n5-course-extra-24-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "相談",
+        "kana": "そうだん"
+      },
+      "meaning": {
+        "vi": "Trao đổi, xin lời khuyên",
+        "en": "Consultation"
+      }
+    },
+    {
+      "id": "n5-course-extra-24-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "おかげ",
+        "kana": "おかげ"
+      },
+      "meaning": {
+        "vi": "Nhờ có",
+        "en": "Thanks to"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "帰国",
+        "kana": "きこく"
+      },
+      "meaning": {
+        "vi": "Về nước",
+        "en": "Returning to one's country"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "出発",
+        "kana": "しゅっぱつ"
+      },
+      "meaning": {
+        "vi": "Khởi hành",
+        "en": "Departure"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "到着",
+        "kana": "とうちゃく"
+      },
+      "meaning": {
+        "vi": "Đến nơi",
+        "en": "Arrival"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "連絡する",
+        "kana": "れんらくする"
+      },
+      "meaning": {
+        "vi": "Liên lạc",
+        "en": "Contact"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-05",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "間に合う",
+        "kana": "まにあう"
+      },
+      "meaning": {
+        "vi": "Kịp giờ",
+        "en": "Be in time"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-06",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "遅れる",
+        "kana": "おくれる"
+      },
+      "meaning": {
+        "vi": "Đến muộn",
+        "en": "Be late"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-07",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "中止",
+        "kana": "ちゅうし"
+      },
+      "meaning": {
+        "vi": "Hủy, ngừng",
+        "en": "Cancellation"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-08",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "用意",
+        "kana": "ようい"
+      },
+      "meaning": {
+        "vi": "Chuẩn bị",
+        "en": "Preparation"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-09",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "晴れる",
+        "kana": "はれる"
+      },
+      "meaning": {
+        "vi": "Trời quang",
+        "en": "Clear up"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-10",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "降る",
+        "kana": "ふる"
+      },
+      "meaning": {
+        "vi": "Rơi (mưa, tuyết)",
+        "en": "Fall (rain, snow)"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-11",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "将来",
+        "kana": "しょうらい"
+      },
+      "meaning": {
+        "vi": "Tương lai",
+        "en": "Future"
+      }
+    },
+    {
+      "id": "n5-course-extra-25-12",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "どんなに",
+        "kana": "どんなに"
+      },
+      "meaning": {
+        "vi": "Dù đến mức nào (với ても)",
+        "en": "No matter how (with ても)"
+      }
+    },
+    {
       "id": "n5-course-kanji-4eba",
       "level": "N5",
       "category": "kanji",
@@ -23767,6 +27784,22 @@
         "n5-course-v2-01-word-18",
         "n5-course-v2-01-word-19",
         "n5-course-v2-01-word-20",
+        "n5-course-extra-01-01",
+        "n5-course-extra-01-02",
+        "n5-course-extra-01-03",
+        "n5-course-extra-01-04",
+        "n5-course-extra-01-05",
+        "n5-course-extra-01-06",
+        "n5-course-extra-01-07",
+        "n5-course-extra-01-08",
+        "n5-course-extra-01-09",
+        "n5-course-extra-01-10",
+        "n5-course-extra-01-11",
+        "n5-course-extra-01-12",
+        "n5-course-extra-01-13",
+        "n5-course-extra-01-14",
+        "n5-course-extra-01-15",
+        "n5-course-extra-01-16",
         "course-01-sentence-01",
         "course-01-sentence-02"
       ],
@@ -23955,6 +27988,22 @@
         "course-02-word-04",
         "n5-course-v2-02-word-19",
         "n5-course-v2-02-word-20",
+        "n5-course-extra-02-01",
+        "n5-course-extra-02-02",
+        "n5-course-extra-02-03",
+        "n5-course-extra-02-04",
+        "n5-course-extra-02-05",
+        "n5-course-extra-02-06",
+        "n5-course-extra-02-07",
+        "n5-course-extra-02-08",
+        "n5-course-v2-18-word-14",
+        "n5-course-extra-02-10",
+        "n5-course-extra-02-11",
+        "n5-course-extra-02-12",
+        "n5-course-extra-02-13",
+        "n5-course-extra-02-14",
+        "n5-course-extra-02-15",
+        "n5-course-extra-02-16",
         "course-02-sentence-01",
         "course-02-sentence-02"
       ],
@@ -24121,6 +28170,22 @@
         "n5-course-v2-03-word-18",
         "n5-course-v2-03-word-19",
         "n5-course-v2-03-word-20",
+        "n5-course-extra-03-01",
+        "n5-course-extra-03-02",
+        "n5-course-extra-03-03",
+        "n5-course-v2-12-word-18",
+        "n5-course-extra-03-05",
+        "n5-course-extra-03-06",
+        "n5-course-extra-03-07",
+        "n5-course-extra-03-08",
+        "n5-course-extra-03-09",
+        "n5-course-extra-03-10",
+        "n5-course-extra-03-11",
+        "n5-course-extra-03-12",
+        "n5-course-extra-03-13",
+        "n5-course-extra-03-14",
+        "n5-course-extra-03-15",
+        "n5-course-extra-03-16",
         "course-03-sentence-01",
         "course-03-sentence-02"
       ],
@@ -24288,6 +28353,26 @@
         "n5-course-v2-04-word-18",
         "n5-course-v2-04-word-19",
         "course-04-word-04",
+        "n5-course-extra-04-01",
+        "n5-course-extra-04-02",
+        "n5-course-extra-04-03",
+        "n5-course-extra-04-04",
+        "n5-course-extra-04-05",
+        "n5-course-extra-04-06",
+        "n5-course-extra-04-07",
+        "n5-course-extra-04-08",
+        "n5-course-v2-20-word-08",
+        "n5-course-extra-04-10",
+        "n5-course-extra-04-11",
+        "n5-course-extra-04-12",
+        "n5-course-extra-04-13",
+        "n5-course-extra-04-14",
+        "n5-course-extra-04-15",
+        "n5-course-extra-04-16",
+        "n5-course-extra-04-17",
+        "n5-course-extra-04-18",
+        "n5-course-extra-04-19",
+        "n5-course-extra-04-20",
         "course-04-sentence-01",
         "course-04-sentence-02"
       ],
@@ -24359,7 +28444,8 @@
           },
           "itemId": "n5-course-kanji-6bce",
           "exampleIds": [
-            "course-04-word-03"
+            "course-04-word-03",
+            "n5-course-extra-04-05"
           ]
         },
         {
@@ -24376,7 +28462,8 @@
           },
           "itemId": "n5-course-kanji-671d",
           "exampleIds": [
-            "course-04-word-01"
+            "course-04-word-01",
+            "n5-course-extra-04-05"
           ]
         },
         {
@@ -24451,6 +28538,26 @@
         "n5-course-v2-05-word-18",
         "n5-course-v2-05-word-19",
         "n5-course-v2-05-word-20",
+        "n5-course-extra-05-01",
+        "n5-course-extra-05-02",
+        "n5-course-extra-05-03",
+        "n5-course-extra-05-04",
+        "n5-course-extra-05-05",
+        "n5-course-extra-05-06",
+        "n5-course-extra-05-07",
+        "n5-course-extra-05-08",
+        "n5-course-extra-05-09",
+        "n5-course-extra-05-10",
+        "n5-course-extra-05-11",
+        "n5-course-extra-05-12",
+        "n5-course-extra-05-13",
+        "n5-course-extra-05-14",
+        "n5-course-extra-05-15",
+        "n5-course-extra-05-16",
+        "n5-course-extra-05-17",
+        "n5-course-extra-05-18",
+        "n5-course-extra-05-19",
+        "n5-course-extra-05-20",
         "course-05-sentence-01",
         "course-05-sentence-02"
       ],
@@ -24616,6 +28723,22 @@
         "n5-course-v2-06-word-18",
         "course-06-word-02",
         "n5-course-v2-06-word-20",
+        "n5-course-extra-06-01",
+        "n5-course-extra-06-02",
+        "n5-course-extra-06-03",
+        "n5-course-extra-06-04",
+        "n5-course-extra-06-05",
+        "n5-course-extra-06-06",
+        "n5-course-extra-06-07",
+        "n5-course-extra-06-08",
+        "n5-course-extra-06-09",
+        "n5-course-extra-06-10",
+        "n5-course-extra-06-11",
+        "n5-course-extra-06-12",
+        "n5-course-extra-06-13",
+        "n5-course-extra-06-14",
+        "n5-course-extra-06-15",
+        "n5-course-extra-06-16",
         "course-06-sentence-01",
         "course-06-sentence-02"
       ],
@@ -24780,6 +28903,18 @@
         "n5-course-v2-07-word-18",
         "n5-course-v2-07-word-19",
         "n5-course-v2-07-word-20",
+        "n5-course-extra-07-01",
+        "n5-course-extra-07-02",
+        "n5-course-extra-07-03",
+        "n5-course-extra-07-04",
+        "n5-course-extra-07-05",
+        "n5-course-extra-07-06",
+        "n5-course-extra-07-07",
+        "n5-course-extra-07-08",
+        "n5-course-extra-07-09",
+        "n5-course-extra-07-10",
+        "n5-course-extra-07-11",
+        "n5-course-extra-07-12",
         "course-07-sentence-01",
         "course-07-sentence-02"
       ],
@@ -24947,6 +29082,26 @@
         "course-08-word-03",
         "n5-course-v2-08-word-19",
         "n5-course-v2-08-word-20",
+        "n5-course-extra-08-01",
+        "n5-course-extra-08-02",
+        "n5-course-extra-08-03",
+        "course-19-word-04",
+        "n5-course-extra-08-05",
+        "n5-course-extra-08-06",
+        "n5-course-extra-08-07",
+        "n5-course-v2-24-word-15",
+        "course-18-word-04",
+        "n5-course-v2-20-word-11",
+        "n5-course-extra-08-11",
+        "n5-course-extra-08-12",
+        "n5-course-extra-08-13",
+        "n5-course-extra-08-14",
+        "n5-course-extra-08-15",
+        "n5-course-extra-08-16",
+        "n5-course-extra-08-17",
+        "n5-course-extra-08-18",
+        "n5-course-extra-08-19",
+        "n5-course-extra-08-20",
         "course-08-sentence-01",
         "course-08-sentence-02"
       ],
@@ -25112,6 +29267,18 @@
         "n5-course-v2-09-word-18",
         "n5-course-v2-09-word-19",
         "n5-course-v2-09-word-20",
+        "n5-course-extra-09-01",
+        "n5-course-extra-09-02",
+        "n5-course-extra-09-03",
+        "n5-course-extra-09-04",
+        "n5-course-extra-09-05",
+        "n5-course-extra-09-06",
+        "n5-course-extra-09-07",
+        "n5-course-extra-09-08",
+        "n5-course-extra-09-09",
+        "n5-course-extra-09-10",
+        "n5-course-extra-09-11",
+        "n5-course-extra-09-12",
         "course-09-sentence-01",
         "course-09-sentence-02"
       ],
@@ -25186,7 +29353,8 @@
           },
           "itemId": "n5-course-kanji-6b4c",
           "exampleIds": [
-            "course-09-word-02"
+            "course-09-word-02",
+            "n5-course-extra-09-06"
           ]
         },
         {
@@ -25281,6 +29449,18 @@
         "n5-course-v2-10-word-18",
         "n5-course-v2-10-word-19",
         "course-10-word-04",
+        "n5-course-v2-22-word-11",
+        "n5-course-extra-10-02",
+        "n5-course-v2-14-word-15",
+        "n5-course-v2-14-word-16",
+        "n5-course-extra-10-05",
+        "n5-course-extra-10-06",
+        "n5-course-extra-10-07",
+        "n5-course-extra-10-08",
+        "n5-course-extra-10-09",
+        "n5-course-extra-10-10",
+        "n5-course-extra-10-11",
+        "n5-course-extra-10-12",
         "course-10-sentence-01",
         "course-10-sentence-02"
       ],
@@ -25450,6 +29630,26 @@
         "course-11-word-03",
         "course-11-word-04",
         "n5-course-v2-11-word-20",
+        "n5-course-extra-11-01",
+        "n5-course-extra-11-02",
+        "n5-course-extra-11-03",
+        "n5-course-extra-11-04",
+        "n5-course-extra-11-05",
+        "n5-course-extra-11-06",
+        "n5-course-extra-11-07",
+        "n5-course-extra-11-08",
+        "n5-course-extra-11-09",
+        "n5-course-extra-11-10",
+        "n5-course-extra-11-11",
+        "n5-course-extra-11-12",
+        "n5-course-extra-11-13",
+        "n5-course-extra-11-14",
+        "n5-course-extra-11-15",
+        "n5-course-extra-11-16",
+        "n5-course-extra-11-17",
+        "n5-course-extra-11-18",
+        "n5-course-extra-11-19",
+        "n5-course-extra-11-20",
         "course-11-sentence-01",
         "course-11-sentence-02"
       ],
@@ -25619,6 +29819,18 @@
         "n5-course-v2-12-word-18",
         "n5-course-v2-12-word-19",
         "n5-course-v2-12-word-20",
+        "n5-course-extra-12-01",
+        "n5-course-extra-12-02",
+        "n5-course-extra-12-03",
+        "n5-course-extra-12-04",
+        "n5-course-extra-12-05",
+        "n5-course-extra-12-06",
+        "n5-course-extra-12-07",
+        "n5-course-extra-12-08",
+        "n5-course-extra-12-09",
+        "n5-course-extra-12-10",
+        "n5-course-extra-12-11",
+        "n5-course-extra-12-12",
         "course-12-sentence-01",
         "course-12-sentence-02"
       ],
@@ -25783,6 +29995,18 @@
         "n5-course-v2-13-word-18",
         "n5-course-v2-13-word-19",
         "n5-course-v2-13-word-20",
+        "n5-course-extra-13-01",
+        "n5-course-extra-13-02",
+        "n5-course-extra-13-03",
+        "n5-course-extra-13-04",
+        "n5-course-v2-22-word-08",
+        "n5-course-extra-13-06",
+        "n5-course-extra-13-07",
+        "n5-course-extra-13-08",
+        "n5-course-extra-13-09",
+        "n5-course-extra-13-10",
+        "n5-course-extra-13-11",
+        "n5-course-extra-13-12",
         "course-13-sentence-01",
         "course-13-sentence-02"
       ],
@@ -25947,6 +30171,18 @@
         "n5-course-v2-14-word-18",
         "n5-course-v2-14-word-19",
         "n5-course-v2-14-word-20",
+        "n5-course-extra-14-01",
+        "course-20-word-02",
+        "n5-course-extra-14-03",
+        "n5-course-extra-14-04",
+        "course-06-word-03",
+        "n5-course-v2-06-word-04",
+        "n5-course-extra-14-07",
+        "course-20-word-01",
+        "n5-course-v2-23-word-14",
+        "n5-course-extra-14-10",
+        "n5-course-extra-14-11",
+        "n5-course-extra-14-12",
         "course-14-sentence-01",
         "course-14-sentence-02"
       ],
@@ -26113,6 +30349,18 @@
         "n5-course-v2-15-word-18",
         "n5-course-v2-15-word-19",
         "n5-course-v2-15-word-20",
+        "n5-course-extra-15-01",
+        "n5-course-extra-15-02",
+        "n5-course-extra-15-03",
+        "n5-course-extra-15-04",
+        "n5-course-extra-15-05",
+        "n5-course-extra-15-06",
+        "n5-course-extra-15-07",
+        "n5-course-extra-15-08",
+        "n5-course-extra-15-09",
+        "n5-course-extra-15-10",
+        "n5-course-extra-15-11",
+        "n5-course-extra-15-12",
         "course-15-sentence-01",
         "course-15-sentence-02"
       ],
@@ -26168,7 +30416,8 @@
           },
           "itemId": "n5-course-kanji-7236",
           "exampleIds": [
-            "n5-course-v2-15-word-14"
+            "n5-course-v2-15-word-14",
+            "n5-course-extra-15-01"
           ]
         },
         {
@@ -26185,7 +30434,8 @@
           },
           "itemId": "n5-course-kanji-6bcd",
           "exampleIds": [
-            "n5-course-v2-15-word-15"
+            "n5-course-v2-15-word-15",
+            "n5-course-extra-15-02"
           ]
         },
         {
@@ -26203,7 +30453,8 @@
           },
           "itemId": "n5-course-kanji-5144",
           "exampleIds": [
-            "n5-course-v2-15-word-16"
+            "n5-course-v2-15-word-16",
+            "n5-course-extra-15-03"
           ]
         },
         {
@@ -26220,7 +30471,8 @@
           },
           "itemId": "n5-course-kanji-59c9",
           "exampleIds": [
-            "n5-course-v2-15-word-17"
+            "n5-course-v2-15-word-17",
+            "n5-course-extra-15-04"
           ]
         }
       ]
@@ -26284,6 +30536,18 @@
         "n5-course-v2-16-word-18",
         "n5-course-v2-16-word-19",
         "n5-course-v2-16-word-20",
+        "n5-course-extra-16-01",
+        "n5-course-extra-16-02",
+        "n5-course-extra-16-03",
+        "n5-course-extra-16-04",
+        "n5-course-extra-16-05",
+        "n5-course-extra-16-06",
+        "n5-course-extra-16-07",
+        "n5-course-extra-16-08",
+        "n5-course-extra-16-09",
+        "n5-course-extra-16-10",
+        "n5-course-extra-16-11",
+        "n5-course-extra-16-12",
         "n5-course-v2-16-sentence-01",
         "n5-course-v2-16-sentence-02"
       ],
@@ -26449,6 +30713,18 @@
         "n5-course-v2-17-word-18",
         "n5-course-v2-17-word-19",
         "n5-course-v2-17-word-20",
+        "n5-course-extra-17-01",
+        "n5-course-v2-06-word-02",
+        "n5-course-v2-04-word-14",
+        "n5-course-extra-17-04",
+        "n5-course-v2-03-word-07",
+        "n5-course-extra-17-06",
+        "n5-course-extra-17-07",
+        "n5-course-extra-17-08",
+        "n5-course-extra-17-09",
+        "n5-course-extra-17-10",
+        "n5-course-extra-17-11",
+        "n5-course-extra-17-12",
         "course-16-sentence-01",
         "course-16-sentence-02"
       ],
@@ -26556,7 +30832,8 @@
           },
           "itemId": "n5-course-kanji-75db",
           "exampleIds": [
-            "n5-course-v2-17-word-14"
+            "n5-course-v2-17-word-14",
+            "n5-course-extra-17-06"
           ]
         }
       ]
@@ -26613,6 +30890,18 @@
         "n5-course-v2-18-word-18",
         "n5-course-v2-18-word-19",
         "n5-course-v2-18-word-20",
+        "n5-course-extra-18-01",
+        "n5-course-extra-18-02",
+        "course-06-word-03",
+        "n5-course-v2-14-word-10",
+        "n5-course-extra-18-05",
+        "n5-course-v2-13-word-03",
+        "n5-course-extra-18-07",
+        "n5-course-extra-18-08",
+        "n5-course-extra-18-09",
+        "n5-course-extra-18-10",
+        "n5-course-extra-18-11",
+        "n5-course-extra-18-12",
         "course-17-sentence-01",
         "course-17-sentence-02"
       ],
@@ -26778,6 +31067,18 @@
         "n5-course-v2-19-word-18",
         "n5-course-v2-19-word-19",
         "n5-course-v2-19-word-20",
+        "n5-course-extra-19-01",
+        "n5-course-extra-19-02",
+        "n5-course-extra-19-03",
+        "n5-course-extra-19-04",
+        "n5-course-extra-19-05",
+        "n5-course-extra-19-06",
+        "n5-course-extra-19-07",
+        "n5-course-extra-19-08",
+        "n5-course-extra-19-09",
+        "n5-course-extra-19-10",
+        "n5-course-extra-19-11",
+        "n5-course-extra-19-12",
         "course-18-sentence-01",
         "course-18-sentence-02"
       ],
@@ -26833,7 +31134,8 @@
           },
           "itemId": "n5-course-kanji-65c5",
           "exampleIds": [
-            "n5-course-v2-19-word-06"
+            "n5-course-v2-19-word-06",
+            "n5-course-extra-19-03"
           ]
         },
         {
@@ -26945,6 +31247,18 @@
         "n5-course-v2-20-word-18",
         "n5-course-v2-20-word-19",
         "n5-course-v2-20-word-20",
+        "n5-course-v2-05-word-01",
+        "n5-course-v2-05-word-02",
+        "n5-course-v2-05-word-03",
+        "n5-course-v2-06-word-01",
+        "n5-course-v2-06-word-02",
+        "n5-course-v2-06-word-06",
+        "n5-course-extra-20-07",
+        "n5-course-extra-20-08",
+        "n5-course-v2-05-word-05",
+        "course-14-word-03",
+        "n5-course-extra-20-11",
+        "n5-course-extra-20-12",
         "n5-course-v2-20-sentence-01",
         "n5-course-v2-20-sentence-02"
       ],
@@ -27117,6 +31431,18 @@
         "n5-course-v2-21-word-18",
         "n5-course-v2-21-word-19",
         "n5-course-v2-21-word-20",
+        "n5-course-extra-21-01",
+        "n5-course-extra-21-02",
+        "n5-course-extra-21-03",
+        "n5-course-extra-21-04",
+        "n5-course-extra-21-05",
+        "n5-course-extra-21-06",
+        "n5-course-extra-21-07",
+        "n5-course-extra-21-08",
+        "n5-course-extra-21-09",
+        "course-16-word-04",
+        "n5-course-extra-21-11",
+        "n5-course-extra-21-12",
         "course-19-sentence-01",
         "course-19-sentence-02"
       ],
@@ -27283,6 +31609,18 @@
         "n5-course-v2-22-word-18",
         "n5-course-v2-22-word-19",
         "n5-course-v2-22-word-20",
+        "n5-course-extra-22-01",
+        "n5-course-extra-22-02",
+        "n5-course-extra-22-03",
+        "n5-course-extra-22-04",
+        "n5-course-extra-03-15",
+        "n5-course-extra-22-06",
+        "n5-course-extra-22-07",
+        "n5-course-extra-22-08",
+        "n5-course-extra-22-09",
+        "n5-course-extra-22-10",
+        "n5-course-extra-22-11",
+        "n5-course-extra-22-12",
         "n5-course-v2-22-sentence-01",
         "n5-course-v2-22-sentence-02"
       ],
@@ -27339,7 +31677,8 @@
           },
           "itemId": "n5-course-kanji-7740",
           "exampleIds": [
-            "n5-course-v2-22-word-01"
+            "n5-course-v2-22-word-01",
+            "n5-course-extra-22-06"
           ]
         },
         {
@@ -27371,7 +31710,8 @@
           },
           "itemId": "n5-course-kanji-5c4b",
           "exampleIds": [
-            "n5-course-v2-22-word-11"
+            "n5-course-v2-22-word-11",
+            "n5-course-extra-22-12"
           ]
         },
         {
@@ -27447,6 +31787,18 @@
         "n5-course-v2-23-word-18",
         "n5-course-v2-23-word-19",
         "n5-course-v2-23-word-20",
+        "n5-course-extra-23-02",
+        "n5-course-extra-23-03",
+        "n5-course-v2-13-word-13",
+        "n5-course-extra-23-05",
+        "n5-course-extra-23-06",
+        "n5-course-extra-23-07",
+        "n5-course-extra-23-08",
+        "n5-course-extra-23-09",
+        "n5-course-extra-23-10",
+        "n5-course-extra-23-11",
+        "n5-course-extra-23-12",
+        "n5-course-extra-23-13",
         "n5-course-v2-23-sentence-01",
         "n5-course-v2-23-sentence-02"
       ],
@@ -27612,6 +31964,18 @@
         "n5-course-v2-24-word-18",
         "n5-course-v2-24-word-19",
         "n5-course-v2-06-word-20",
+        "n5-course-extra-24-01",
+        "n5-course-extra-24-02",
+        "n5-course-extra-24-03",
+        "n5-course-v2-13-word-04",
+        "course-07-word-03",
+        "n5-course-v2-07-word-04",
+        "n5-course-v2-07-word-05",
+        "course-20-word-04",
+        "n5-course-extra-24-09",
+        "n5-course-extra-24-10",
+        "n5-course-extra-07-10",
+        "n5-course-extra-24-12",
         "n5-course-v2-24-sentence-01",
         "n5-course-v2-24-sentence-02"
       ],
@@ -27779,6 +32143,18 @@
         "n5-course-v2-03-word-20",
         "n5-course-v2-25-word-19",
         "n5-course-v2-25-word-20",
+        "n5-course-extra-25-01",
+        "n5-course-extra-25-02",
+        "n5-course-extra-25-03",
+        "n5-course-extra-25-04",
+        "n5-course-extra-25-05",
+        "n5-course-extra-25-06",
+        "n5-course-extra-25-07",
+        "n5-course-extra-25-08",
+        "n5-course-extra-25-09",
+        "n5-course-extra-25-10",
+        "n5-course-extra-25-11",
+        "n5-course-extra-25-12",
         "n5-course-v2-25-sentence-01",
         "n5-course-v2-25-sentence-02"
       ],

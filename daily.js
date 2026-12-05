@@ -50,7 +50,7 @@ function startDailyPractice(lesson,scope='all'){
   if(item.order)session.push(makeQ(item,'order'));
  }
  for(const entry of lesson.kanji||[]){const item=data.items.find(i=>i.id===entry.itemId);if(item){session.push(makeQ(item,'meaning'));session.push(makeQ(item,'reading'));}}
- session=shuffle(session).slice(0,30);render();
+ session=shuffle(session);if(!lesson.rules)session=session.slice(0,30);render();
 }
 function dailyCompletionHTML(){return `<p>${esc(dt('result'))}</p><button id="finishDaily" class="wide">${esc(dt(dailyPracticeScope==='kanji'?'back':'finish'))}</button>`}
 function finishDaily(){
@@ -61,7 +61,7 @@ function finishDaily(){
 }
 
 function coursePanel(lesson,tab,page){
- if(tab==='vocabulary')return dailyCards(lesson.items.filter(i=>i.category==='vocabulary'),page,at('Từ vựng','Vocabulary'));
+ if(tab==='vocabulary')return `<div class="vocabulary-list">${lessonItems(lesson.items.filter(i=>i.category==='vocabulary'),'daily-vocabulary',at('Từ vựng','Vocabulary'))}</div>`;
  if(tab==='examples')return dailyCards(lesson.items.filter(i=>i.category==='sentences'),page,at('Câu ví dụ','Example sentences'));
  if(tab==='kanji')return kanjiCards(lesson,page);
  if(tab==='grammar')return `<div class="grammar-grid">${lesson.rules.map(r=>`<article class="grammar-rule"><b lang="ja">${esc(r.pattern)}</b><p>${esc(loc(r.explanation))}</p></article>`).join('')}</div>`;

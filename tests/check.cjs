@@ -10,11 +10,11 @@ vm.runInContext(`
 load(fixture);
 assert.equal(cfg.mode,'daily');assert.equal(t('daily'),'Bài học hằng ngày');
 assert.equal(dailyLessons().length,25);
-for(const l of dailyLessons()){renderDaily(l.id);assert($('exercise').innerHTML.includes('role="tablist"'));assert(!$('exercise').innerHTML.includes('data-dialogue'));assert($('exercise').innerHTML.includes('Trang 1/3'));renderDaily(l.id,'listening');assert($('exercise').innerHTML.includes('data-dialogue'));renderDaily(l.id,'kanji');assert($('exercise').innerHTML.includes('kanji-card'));assert(l.kanji.length===4);startDailyPractice(l,'kanji');assert(session.length===8);startDailyPractice(l);assert(session.length===30);assert(l.items.filter(i=>i.category==='vocabulary').length===20);assert.equal(l.reference.lesson,l.lessonNumber);assert($('exercise').innerHTML.includes('audioRate'));}
+for(const l of dailyLessons()){renderDaily(l.id);assert($('exercise').innerHTML.includes('role="tablist"'));assert(!$('exercise').innerHTML.includes('data-dialogue'));assert(!$('exercise').innerHTML.includes('data-daily-page'));assert.equal(($('exercise').innerHTML.match(/class="lesson-item"/g)||[]).length,l.items.filter(i=>i.category==='vocabulary').length);renderDaily(l.id,'listening');assert($('exercise').innerHTML.includes('data-dialogue'));renderDaily(l.id,'kanji');assert($('exercise').innerHTML.includes('kanji-card'));assert(l.kanji.length===4);startDailyPractice(l,'kanji');assert(session.length===8);startDailyPractice(l);assert.equal(session.length,l.items.length+8);assert(l.items.filter(i=>i.category==='vocabulary').length>=32);for(const item of l.items)assert(session.some(q=>q.item.id===item.id));assert.equal(l.reference.lesson,l.lessonNumber);assert($('exercise').innerHTML.includes('audioRate'));}
 cfg.dailyPath='library';
 const lessons=dailyLessons();
-assert.equal(lessons.flatMap(l=>l.items).length,1370);
-assert.equal(new Set(lessons.flatMap(l=>l.items.map(i=>i.id))).size,1370);
+assert.equal(lessons.flatMap(l=>l.items).length,fixture.items.length);
+assert.equal(new Set(lessons.flatMap(l=>l.items.map(i=>i.id))).size,fixture.items.length);
 for(const lesson of lessons){
  assert(lesson.items.length<=10);assert(lesson.items.every(i=>i.category===lesson.category));
  renderDaily(lesson.id);assert($('exercise').innerHTML.includes(lesson.id));
@@ -41,7 +41,7 @@ voices=[{lang:'en-US'}];speakJapanese('ねこ');assert($('audioStatus').textCont
 assert(audioButton('<script>').includes('&lt;script&gt;'));
 const invalidKanji=JSON.parse(JSON.stringify(fixture));invalidKanji.courseLessons[0].kanji[0].exampleIds=['missing'];assert.throws(()=>load(invalidKanji));
 const bad=JSON.parse(JSON.stringify(fixture));bad.courseLessons[0].itemIds=['missing'];assert.throws(()=>load(bad));
-console.log('Passed: '+lessons.length+' lessons, all 1370 items, practice, completion, backup restore, invalid import, English and quiz mode.');
+console.log('Passed: '+lessons.length+' lessons, all dataset items, practice, completion, backup restore, invalid import, English and quiz mode.');
 `,context);
 
 async function checkLevels(){
@@ -64,7 +64,7 @@ async function checkLevels(){
  assert.equal(run('data'),null);assert.equal(run('session.length'),0);
  const latest=run('loadLevel("N5.json")');
  respond(3,context.fixture);await latest;respond(2,n4);await old;
- assert.equal(run('cfg.level'),'N5');assert.equal(run('data.items.length'),1370);
+ assert.equal(run('cfg.level'),'N5');assert.equal(run('data.items.length'),context.fixture.items.length);
  const change=run('loadLevel("N4.json")');respond(4,n4);await change;
  assert.equal(run('cfg.level'),'N4');assert.equal(run('data.items.length'),2);
  assert.equal(run('dailyLessons().flatMap(l=>l.items).length'),2);

@@ -1,17 +1,14 @@
-"""Check the generated companion course and its lesson references."""
+"""Validate the directly edited N5 JSON and its lesson references."""
 import json
-import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build_course import build_course
-from course_kanji import add_course_kanji
 
 
 class CourseTest(unittest.TestCase):
     def test_course_integrity_and_sequence(self):
-        lessons, items = build_course()
+        data = json.loads((Path(__file__).resolve().parents[1]/'data'/'N5.json').read_text())
+        lessons, items = data['courseLessons'], data['items']
         self.assertEqual(len(lessons), 25)
         by_id = {item['id']: item for item in items}
         self.assertEqual(len(by_id), len(items))
@@ -22,7 +19,7 @@ class CourseTest(unittest.TestCase):
             self.assertEqual(len(lesson['itemIds']), len(set(lesson['itemIds'])))
             words = [by_id[id] for id in lesson['itemIds'] if by_id[id]['category']=='vocabulary']
             examples = [by_id[id] for id in lesson['itemIds'] if by_id[id]['category']=='sentences']
-            self.assertEqual(len(words), 20)
+            self.assertGreaterEqual(len(words), 32)
             self.assertEqual(len(examples), 2)
             for item in words + examples:
                 self.assertTrue(item['japanese']['text'])
@@ -38,9 +35,6 @@ class CourseTest(unittest.TestCase):
         # completion has new IDs so an old short lesson is not marked complete.
         self.assertIn('course-01-word-01', by_id)
         self.assertNotIn('course-01', [l['id'] for l in lessons])
-        bundle = dict(courseLessons=lessons, items=items)
-        add_course_kanji(bundle)
-        by_id = {item['id']: item for item in items}
         for lesson in lessons:
             self.assertEqual(len(lesson['kanji']), 4)
             for k in lesson['kanji']:
@@ -50,11 +44,7 @@ class CourseTest(unittest.TestCase):
                 for id in k['exampleIds']:
                     self.assertIn(id, lesson['itemIds'])
                     self.assertIn(k['character'], by_id[id]['japanese']['text'])
-        generated = json.loads((Path(__file__).resolve().parents[1]/'data'/'N5.json').read_text())
-        self.assertEqual(generated['courseLessons'], lessons)
-        stored = {item['id']: item for item in generated['items']}
-        for item in items:
-            self.assertEqual(stored[item['id']], item)
+
 
 
 if __name__ == '__main__':
