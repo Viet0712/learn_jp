@@ -535,5 +535,12 @@ rules=[('rule-masu','ます','Nhóm 1: hàng う → い + ます; nhóm 2: bỏ
 for id,t,vi,en in rules:add('grammar',t,t,vi,en,tags=['conjugation_rule'])
 forms += [('negative','Phủ định thông thường','Plain negative'),('past','Quá khứ thông thường','Plain past'),('past_negative','Phủ định quá khứ','Plain past negative'),('adverb','Dạng trạng từ','Adverbial form')]
 data={'schemaVersion':1,'title':{'vi':'Tiếng Nhật mỗi ngày','en':'Japanese every day'},'levels':[{'id':'N5','label':'N5'}], 'categories':[{'id':a,'label':{'vi':b,'en':c}} for a,b,c in cats], 'forms':[{'id':a,'label':{'vi':b,'en':c}} for a,b,c in forms], 'items':items}
-Path(__file__).with_name('data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
+from build_course import build_course
+data['courseLessons'], course_items = build_course()
+data['items'].extend(course_items)
+data_dir = Path(__file__).with_name('data')
+data_dir.mkdir(exist_ok=True)
+(data_dir / 'N5.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
+from index_data import write_catalog
+write_catalog()
 print(len(items))

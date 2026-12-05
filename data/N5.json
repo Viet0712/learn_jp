@@ -15691,6 +15691,2986 @@
       "tags": [
         "conjugation_rule"
       ]
+    },
+    {
+      "id": "course-01-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "私",
+        "kana": "わたし"
+      },
+      "meaning": {
+        "vi": "Tôi",
+        "en": "I"
+      }
+    },
+    {
+      "id": "course-01-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "学生",
+        "kana": "がくせい"
+      },
+      "meaning": {
+        "vi": "Sinh viên, học sinh",
+        "en": "Student"
+      }
+    },
+    {
+      "id": "course-01-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "社員",
+        "kana": "しゃいん"
+      },
+      "meaning": {
+        "vi": "Nhân viên công ty",
+        "en": "Company employee"
+      }
+    },
+    {
+      "id": "course-01-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "大学",
+        "kana": "だいがく"
+      },
+      "meaning": {
+        "vi": "Đại học",
+        "en": "University"
+      }
+    },
+    {
+      "id": "course-01-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "私は学生です。",
+        "kana": "わたしはがくせいです。"
+      },
+      "meaning": {
+        "vi": "Tôi là sinh viên.",
+        "en": "I am a student."
+      }
+    },
+    {
+      "id": "course-01-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "姉も学生です。",
+        "kana": "あねもがくせいです。"
+      },
+      "meaning": {
+        "vi": "Chị tôi cũng là sinh viên.",
+        "en": "My older sister is also a student."
+      }
+    },
+    {
+      "id": "course-02-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "鍵",
+        "kana": "かぎ"
+      },
+      "meaning": {
+        "vi": "Chìa khóa",
+        "en": "Key"
+      }
+    },
+    {
+      "id": "course-02-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "財布",
+        "kana": "さいふ"
+      },
+      "meaning": {
+        "vi": "Ví",
+        "en": "Wallet"
+      }
+    },
+    {
+      "id": "course-02-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "傘",
+        "kana": "かさ"
+      },
+      "meaning": {
+        "vi": "Ô",
+        "en": "Umbrella"
+      }
+    },
+    {
+      "id": "course-02-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "手帳",
+        "kana": "てちょう"
+      },
+      "meaning": {
+        "vi": "Sổ tay",
+        "en": "Notebook"
+      }
+    },
+    {
+      "id": "course-02-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "この鍵は私のです。",
+        "kana": "このかぎはわたしのです。"
+      },
+      "meaning": {
+        "vi": "Chìa khóa này là của tôi.",
+        "en": "This key is mine."
+      }
+    },
+    {
+      "id": "course-02-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "それは何ですか。",
+        "kana": "それはなんですか。"
+      },
+      "meaning": {
+        "vi": "Đó là cái gì?",
+        "en": "What is that?"
+      }
+    },
+    {
+      "id": "course-03-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "売り場",
+        "kana": "うりば"
+      },
+      "meaning": {
+        "vi": "Quầy bán hàng",
+        "en": "Sales area"
+      }
+    },
+    {
+      "id": "course-03-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "入口",
+        "kana": "いりぐち"
+      },
+      "meaning": {
+        "vi": "Lối vào",
+        "en": "Entrance"
+      }
+    },
+    {
+      "id": "course-03-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "地下",
+        "kana": "ちか"
+      },
+      "meaning": {
+        "vi": "Tầng hầm",
+        "en": "Basement"
+      }
+    },
+    {
+      "id": "course-03-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "百円",
+        "kana": "ひゃくえん"
+      },
+      "meaning": {
+        "vi": "Một trăm yên",
+        "en": "One hundred yen"
+      }
+    },
+    {
+      "id": "course-03-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "パンの売り場は地下です。",
+        "kana": "ぱんのうりばはちかです。"
+      },
+      "meaning": {
+        "vi": "Quầy bánh mì ở tầng hầm.",
+        "en": "The bread section is in the basement."
+      }
+    },
+    {
+      "id": "course-03-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "このパンをください。",
+        "kana": "このぱんをください。"
+      },
+      "meaning": {
+        "vi": "Cho tôi bánh mì này.",
+        "en": "This bread, please."
+      }
+    },
+    {
+      "id": "course-04-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "朝",
+        "kana": "あさ"
+      },
+      "meaning": {
+        "vi": "Buổi sáng",
+        "en": "Morning"
+      }
+    },
+    {
+      "id": "course-04-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "夜",
+        "kana": "よる"
+      },
+      "meaning": {
+        "vi": "Buổi tối",
+        "en": "Night"
+      }
+    },
+    {
+      "id": "course-04-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "毎日",
+        "kana": "まいにち"
+      },
+      "meaning": {
+        "vi": "Mỗi ngày",
+        "en": "Every day"
+      }
+    },
+    {
+      "id": "course-04-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "半",
+        "kana": "はん"
+      },
+      "meaning": {
+        "vi": "Rưỡi, một nửa",
+        "en": "Half"
+      }
+    },
+    {
+      "id": "course-04-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "毎朝六時半に起きます。",
+        "kana": "まいあさろくじはんにおきます。"
+      },
+      "meaning": {
+        "vi": "Mỗi sáng tôi dậy lúc 6 giờ rưỡi.",
+        "en": "I get up at six thirty every morning."
+      }
+    },
+    {
+      "id": "course-04-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "昨日は働きませんでした。",
+        "kana": "きのうははたらきませんでした。"
+      },
+      "meaning": {
+        "vi": "Hôm qua tôi không làm việc.",
+        "en": "I did not work yesterday."
+      }
+    },
+    {
+      "id": "course-05-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "自転車",
+        "kana": "じてんしゃ"
+      },
+      "meaning": {
+        "vi": "Xe đạp",
+        "en": "Bicycle"
+      }
+    },
+    {
+      "id": "course-05-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "地下鉄",
+        "kana": "ちかてつ"
+      },
+      "meaning": {
+        "vi": "Tàu điện ngầm",
+        "en": "Subway"
+      }
+    },
+    {
+      "id": "course-05-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "週末",
+        "kana": "しゅうまつ"
+      },
+      "meaning": {
+        "vi": "Cuối tuần",
+        "en": "Weekend"
+      }
+    },
+    {
+      "id": "course-05-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一人で",
+        "kana": "ひとりで"
+      },
+      "meaning": {
+        "vi": "Một mình",
+        "en": "Alone"
+      }
+    },
+    {
+      "id": "course-05-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "週末に自転車で海へ行きます。",
+        "kana": "しゅうまつにじてんしゃでうみへいきます。"
+      },
+      "meaning": {
+        "vi": "Cuối tuần tôi đi biển bằng xe đạp.",
+        "en": "I will cycle to the sea this weekend."
+      }
+    },
+    {
+      "id": "course-05-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "友達と駅へ行きました。",
+        "kana": "ともだちとえきへいきました。"
+      },
+      "meaning": {
+        "vi": "Tôi đã đi đến ga cùng bạn.",
+        "en": "I went to the station with a friend."
+      }
+    },
+    {
+      "id": "course-06-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "昼ご飯",
+        "kana": "ひるごはん"
+      },
+      "meaning": {
+        "vi": "Bữa trưa",
+        "en": "Lunch"
+      }
+    },
+    {
+      "id": "course-06-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "写真",
+        "kana": "しゃしん"
+      },
+      "meaning": {
+        "vi": "Ảnh",
+        "en": "Photograph"
+      }
+    },
+    {
+      "id": "course-06-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "読む",
+        "kana": "よむ"
+      },
+      "meaning": {
+        "vi": "Đọc",
+        "en": "Read"
+      }
+    },
+    {
+      "id": "course-06-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "撮る",
+        "kana": "とる"
+      },
+      "meaning": {
+        "vi": "Chụp ảnh",
+        "en": "Take a photograph"
+      }
+    },
+    {
+      "id": "course-06-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "図書館で新聞を読みます。",
+        "kana": "としょかんでしんぶんをよみます。"
+      },
+      "meaning": {
+        "vi": "Tôi đọc báo ở thư viện.",
+        "en": "I read newspapers at the library."
+      }
+    },
+    {
+      "id": "course-06-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "一緒に昼ご飯を食べませんか。",
+        "kana": "いっしょにひるごはんをたべませんか。"
+      },
+      "meaning": {
+        "vi": "Bạn ăn trưa cùng tôi nhé?",
+        "en": "Would you like to have lunch together?"
+      }
+    },
+    {
+      "id": "course-07-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "箸",
+        "kana": "はし"
+      },
+      "meaning": {
+        "vi": "Đũa",
+        "en": "Chopsticks"
+      }
+    },
+    {
+      "id": "course-07-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "贈り物",
+        "kana": "おくりもの"
+      },
+      "meaning": {
+        "vi": "Quà tặng",
+        "en": "Gift"
+      }
+    },
+    {
+      "id": "course-07-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "送る",
+        "kana": "おくる"
+      },
+      "meaning": {
+        "vi": "Gửi",
+        "en": "Send"
+      }
+    },
+    {
+      "id": "course-07-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "もらう",
+        "kana": "もらう"
+      },
+      "meaning": {
+        "vi": "Nhận",
+        "en": "Receive"
+      }
+    },
+    {
+      "id": "course-07-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "日本語でメールを書きます。",
+        "kana": "にほんごでめーるをかきます。"
+      },
+      "meaning": {
+        "vi": "Tôi viết thư điện tử bằng tiếng Nhật.",
+        "en": "I write emails in Japanese."
+      }
+    },
+    {
+      "id": "course-07-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "兄に本をもらいました。",
+        "kana": "あににほんをもらいました。"
+      },
+      "meaning": {
+        "vi": "Tôi nhận sách từ anh trai.",
+        "en": "I received a book from my older brother."
+      }
+    },
+    {
+      "id": "course-08-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "静か",
+        "kana": "しずか"
+      },
+      "meaning": {
+        "vi": "Yên tĩnh",
+        "en": "Quiet"
+      }
+    },
+    {
+      "id": "course-08-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "広い",
+        "kana": "ひろい"
+      },
+      "meaning": {
+        "vi": "Rộng",
+        "en": "Spacious"
+      }
+    },
+    {
+      "id": "course-08-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "便利",
+        "kana": "べんり"
+      },
+      "meaning": {
+        "vi": "Tiện lợi",
+        "en": "Convenient"
+      }
+    },
+    {
+      "id": "course-08-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "新しい",
+        "kana": "あたらしい"
+      },
+      "meaning": {
+        "vi": "Mới",
+        "en": "New"
+      }
+    },
+    {
+      "id": "course-08-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "新しい部屋は広いです。",
+        "kana": "あたらしいへやはひろいです。"
+      },
+      "meaning": {
+        "vi": "Phòng mới rộng.",
+        "en": "The new room is spacious."
+      }
+    },
+    {
+      "id": "course-08-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "この町はあまり静かではありません。",
+        "kana": "このまちはあまりしずかではありません。"
+      },
+      "meaning": {
+        "vi": "Thị trấn này không yên tĩnh lắm.",
+        "en": "This town is not very quiet."
+      }
+    },
+    {
+      "id": "course-09-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "料理",
+        "kana": "りょうり"
+      },
+      "meaning": {
+        "vi": "Nấu ăn, món ăn",
+        "en": "Cooking"
+      }
+    },
+    {
+      "id": "course-09-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "歌",
+        "kana": "うた"
+      },
+      "meaning": {
+        "vi": "Bài hát",
+        "en": "Song"
+      }
+    },
+    {
+      "id": "course-09-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "好き",
+        "kana": "すき"
+      },
+      "meaning": {
+        "vi": "Thích",
+        "en": "Like"
+      }
+    },
+    {
+      "id": "course-09-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "分かる",
+        "kana": "わかる"
+      },
+      "meaning": {
+        "vi": "Hiểu",
+        "en": "Understand"
+      }
+    },
+    {
+      "id": "course-09-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "私は料理が好きです。",
+        "kana": "わたしはりょうりがすきです。"
+      },
+      "meaning": {
+        "vi": "Tôi thích nấu ăn.",
+        "en": "I like cooking."
+      }
+    },
+    {
+      "id": "course-09-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "明日は試験ですから、勉強します。",
+        "kana": "あしたはしけんですから、べんきょうします。"
+      },
+      "meaning": {
+        "vi": "Vì mai có thi nên tôi học.",
+        "en": "I will study because I have an exam tomorrow."
+      }
+    },
+    {
+      "id": "course-10-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "隣",
+        "kana": "となり"
+      },
+      "meaning": {
+        "vi": "Bên cạnh",
+        "en": "Next door"
+      }
+    },
+    {
+      "id": "course-10-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "後ろ",
+        "kana": "うしろ"
+      },
+      "meaning": {
+        "vi": "Phía sau",
+        "en": "Behind"
+      }
+    },
+    {
+      "id": "course-10-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "猫",
+        "kana": "ねこ"
+      },
+      "meaning": {
+        "vi": "Mèo",
+        "en": "Cat"
+      }
+    },
+    {
+      "id": "course-10-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "庭",
+        "kana": "にわ"
+      },
+      "meaning": {
+        "vi": "Vườn",
+        "en": "Garden"
+      }
+    },
+    {
+      "id": "course-10-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "庭に猫がいます。",
+        "kana": "にわにねこがいます。"
+      },
+      "meaning": {
+        "vi": "Có mèo trong vườn.",
+        "en": "There is a cat in the garden."
+      }
+    },
+    {
+      "id": "course-10-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "鍵は机の上にあります。",
+        "kana": "かぎはつくえのうえにあります。"
+      },
+      "meaning": {
+        "vi": "Chìa khóa ở trên bàn.",
+        "en": "The key is on the desk."
+      }
+    },
+    {
+      "id": "course-11-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二人",
+        "kana": "ふたり"
+      },
+      "meaning": {
+        "vi": "Hai người",
+        "en": "Two people"
+      }
+    },
+    {
+      "id": "course-11-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "三枚",
+        "kana": "さんまい"
+      },
+      "meaning": {
+        "vi": "Ba tờ",
+        "en": "Three flat objects"
+      }
+    },
+    {
+      "id": "course-11-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "一週間",
+        "kana": "いっしゅうかん"
+      },
+      "meaning": {
+        "vi": "Một tuần",
+        "en": "One week"
+      }
+    },
+    {
+      "id": "course-11-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "二回",
+        "kana": "にかい"
+      },
+      "meaning": {
+        "vi": "Hai lần",
+        "en": "Twice"
+      }
+    },
+    {
+      "id": "course-11-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "一週間に二回泳ぎます。",
+        "kana": "いっしゅうかんににかいおよぎます。"
+      },
+      "meaning": {
+        "vi": "Tôi bơi hai lần mỗi tuần.",
+        "en": "I swim twice a week."
+      }
+    },
+    {
+      "id": "course-11-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "切手を三枚買いました。",
+        "kana": "きってをさんまいかいました。"
+      },
+      "meaning": {
+        "vi": "Tôi mua ba con tem.",
+        "en": "I bought three stamps."
+      }
+    },
+    {
+      "id": "course-12-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "暖かい",
+        "kana": "あたたかい"
+      },
+      "meaning": {
+        "vi": "Ấm áp",
+        "en": "Warm"
+      }
+    },
+    {
+      "id": "course-12-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "涼しい",
+        "kana": "すずしい"
+      },
+      "meaning": {
+        "vi": "Mát mẻ",
+        "en": "Cool"
+      }
+    },
+    {
+      "id": "course-12-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "春",
+        "kana": "はる"
+      },
+      "meaning": {
+        "vi": "Mùa xuân",
+        "en": "Spring"
+      }
+    },
+    {
+      "id": "course-12-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "秋",
+        "kana": "あき"
+      },
+      "meaning": {
+        "vi": "Mùa thu",
+        "en": "Autumn"
+      }
+    },
+    {
+      "id": "course-12-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "昨日は暖かかったです。",
+        "kana": "きのうはあたたかかったです。"
+      },
+      "meaning": {
+        "vi": "Hôm qua trời ấm.",
+        "en": "It was warm yesterday."
+      }
+    },
+    {
+      "id": "course-12-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "春より秋のほうが好きです。",
+        "kana": "はるよりあきのほうがすきです。"
+      },
+      "meaning": {
+        "vi": "Tôi thích thu hơn xuân.",
+        "en": "I like autumn more than spring."
+      }
+    },
+    {
+      "id": "course-13-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "欲しい",
+        "kana": "ほしい"
+      },
+      "meaning": {
+        "vi": "Muốn có",
+        "en": "Want a thing"
+      }
+    },
+    {
+      "id": "course-13-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "休み",
+        "kana": "やすみ"
+      },
+      "meaning": {
+        "vi": "Ngày nghỉ",
+        "en": "Day off"
+      }
+    },
+    {
+      "id": "course-13-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "買い物",
+        "kana": "かいもの"
+      },
+      "meaning": {
+        "vi": "Mua sắm",
+        "en": "Shopping"
+      }
+    },
+    {
+      "id": "course-13-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "飲み物",
+        "kana": "のみもの"
+      },
+      "meaning": {
+        "vi": "Đồ uống",
+        "en": "Drink"
+      }
+    },
+    {
+      "id": "course-13-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "新しい自転車が欲しいです。",
+        "kana": "あたらしいじてんしゃがほしいです。"
+      },
+      "meaning": {
+        "vi": "Tôi muốn có xe đạp mới.",
+        "en": "I want a new bicycle."
+      }
+    },
+    {
+      "id": "course-13-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "駅へ友達を迎えに行きます。",
+        "kana": "えきへともだちをむかえにいきます。"
+      },
+      "meaning": {
+        "vi": "Tôi đến ga đón bạn.",
+        "en": "I will go to the station to meet my friend."
+      }
+    },
+    {
+      "id": "course-14-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "開ける",
+        "kana": "あける"
+      },
+      "meaning": {
+        "vi": "Mở",
+        "en": "Open"
+      }
+    },
+    {
+      "id": "course-14-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "閉める",
+        "kana": "しめる"
+      },
+      "meaning": {
+        "vi": "Đóng",
+        "en": "Close"
+      }
+    },
+    {
+      "id": "course-14-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "待つ",
+        "kana": "まつ"
+      },
+      "meaning": {
+        "vi": "Chờ",
+        "en": "Wait"
+      }
+    },
+    {
+      "id": "course-14-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "手伝う",
+        "kana": "てつだう"
+      },
+      "meaning": {
+        "vi": "Giúp",
+        "en": "Help"
+      }
+    },
+    {
+      "id": "course-14-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "窓を開けてください。",
+        "kana": "まどをあけてください。"
+      },
+      "meaning": {
+        "vi": "Hãy mở cửa sổ.",
+        "en": "Please open the window."
+      }
+    },
+    {
+      "id": "course-14-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "今、夕食を作っています。",
+        "kana": "いま、ゆうしょくをつくっています。"
+      },
+      "meaning": {
+        "vi": "Giờ tôi đang nấu bữa tối.",
+        "en": "I am making dinner now."
+      }
+    },
+    {
+      "id": "course-15-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "使う",
+        "kana": "つかう"
+      },
+      "meaning": {
+        "vi": "Sử dụng",
+        "en": "Use"
+      }
+    },
+    {
+      "id": "course-15-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "住む",
+        "kana": "すむ"
+      },
+      "meaning": {
+        "vi": "Sống, cư trú",
+        "en": "Live"
+      }
+    },
+    {
+      "id": "course-15-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "知る",
+        "kana": "しる"
+      },
+      "meaning": {
+        "vi": "Biết",
+        "en": "Know"
+      }
+    },
+    {
+      "id": "course-15-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "明るい",
+        "kana": "あかるい"
+      },
+      "meaning": {
+        "vi": "Sáng sủa",
+        "en": "Bright"
+      }
+    },
+    {
+      "id": "course-15-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "ここで写真を撮ってもいいですか。",
+        "kana": "ここでしゃしんをとってもいいですか。"
+      },
+      "meaning": {
+        "vi": "Tôi chụp ảnh ở đây được không?",
+        "en": "May I take photos here?"
+      }
+    },
+    {
+      "id": "course-15-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "手を洗ってから、料理します。",
+        "kana": "てをあらってから、りょうりします。"
+      },
+      "meaning": {
+        "vi": "Rửa tay xong tôi nấu ăn.",
+        "en": "I cook after washing my hands."
+      }
+    },
+    {
+      "id": "course-16-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "忘れる",
+        "kana": "わすれる"
+      },
+      "meaning": {
+        "vi": "Quên",
+        "en": "Forget"
+      }
+    },
+    {
+      "id": "course-16-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "薬",
+        "kana": "くすり"
+      },
+      "meaning": {
+        "vi": "Thuốc",
+        "en": "Medicine"
+      }
+    },
+    {
+      "id": "course-16-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "払う",
+        "kana": "はらう"
+      },
+      "meaning": {
+        "vi": "Trả tiền",
+        "en": "Pay"
+      }
+    },
+    {
+      "id": "course-16-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "大切",
+        "kana": "たいせつ"
+      },
+      "meaning": {
+        "vi": "Quan trọng",
+        "en": "Important"
+      }
+    },
+    {
+      "id": "course-16-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "明日、薬を飲まなければなりません。",
+        "kana": "あした、くすりをのまなければなりません。"
+      },
+      "meaning": {
+        "vi": "Ngày mai tôi phải uống thuốc.",
+        "en": "I must take medicine tomorrow."
+      }
+    },
+    {
+      "id": "course-16-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "今日は払わなくてもいいです。",
+        "kana": "きょうははらわなくてもいいです。"
+      },
+      "meaning": {
+        "vi": "Hôm nay không cần trả tiền.",
+        "en": "You do not need to pay today."
+      }
+    },
+    {
+      "id": "course-17-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "趣味",
+        "kana": "しゅみ"
+      },
+      "meaning": {
+        "vi": "Sở thích",
+        "en": "Hobby"
+      }
+    },
+    {
+      "id": "course-17-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "弾く",
+        "kana": "ひく"
+      },
+      "meaning": {
+        "vi": "Chơi đàn",
+        "en": "Play a string or keyboard instrument"
+      }
+    },
+    {
+      "id": "course-17-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "運転",
+        "kana": "うんてん"
+      },
+      "meaning": {
+        "vi": "Lái xe",
+        "en": "Driving"
+      }
+    },
+    {
+      "id": "course-17-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "予約",
+        "kana": "よやく"
+      },
+      "meaning": {
+        "vi": "Đặt trước",
+        "en": "Reservation"
+      }
+    },
+    {
+      "id": "course-17-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "私はピアノを弾くことができます。",
+        "kana": "わたしはぴあのをひくことができます。"
+      },
+      "meaning": {
+        "vi": "Tôi có thể chơi piano.",
+        "en": "I can play the piano."
+      }
+    },
+    {
+      "id": "course-17-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "寝る前に、本を読みます。",
+        "kana": "ねるまえに、ほんをよみます。"
+      },
+      "meaning": {
+        "vi": "Tôi đọc sách trước khi ngủ.",
+        "en": "I read a book before going to bed."
+      }
+    },
+    {
+      "id": "course-18-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "登る",
+        "kana": "のぼる"
+      },
+      "meaning": {
+        "vi": "Leo",
+        "en": "Climb"
+      }
+    },
+    {
+      "id": "course-18-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "掃除",
+        "kana": "そうじ"
+      },
+      "meaning": {
+        "vi": "Dọn dẹp",
+        "en": "Cleaning"
+      }
+    },
+    {
+      "id": "course-18-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "洗濯",
+        "kana": "せんたく"
+      },
+      "meaning": {
+        "vi": "Giặt giũ",
+        "en": "Laundry"
+      }
+    },
+    {
+      "id": "course-18-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "元気",
+        "kana": "げんき"
+      },
+      "meaning": {
+        "vi": "Khỏe mạnh",
+        "en": "Healthy"
+      }
+    },
+    {
+      "id": "course-18-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "富士山に登ったことがあります。",
+        "kana": "ふじさんにのぼったことがあります。"
+      },
+      "meaning": {
+        "vi": "Tôi đã từng leo núi Phú Sĩ.",
+        "en": "I have climbed Mount Fuji."
+      }
+    },
+    {
+      "id": "course-18-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "休みの日は掃除したり、洗濯したりします。",
+        "kana": "やすみのひはそうじしたり、せんたくしたりします。"
+      },
+      "meaning": {
+        "vi": "Ngày nghỉ tôi dọn nhà, giặt đồ và các việc khác.",
+        "en": "On days off I do things like cleaning and laundry."
+      }
+    },
+    {
+      "id": "course-19-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "思う",
+        "kana": "おもう"
+      },
+      "meaning": {
+        "vi": "Nghĩ",
+        "en": "Think"
+      }
+    },
+    {
+      "id": "course-19-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "言う",
+        "kana": "いう"
+      },
+      "meaning": {
+        "vi": "Nói",
+        "en": "Say"
+      }
+    },
+    {
+      "id": "course-19-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "試験",
+        "kana": "しけん"
+      },
+      "meaning": {
+        "vi": "Kỳ thi",
+        "en": "Exam"
+      }
+    },
+    {
+      "id": "course-19-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "難しい",
+        "kana": "むずかしい"
+      },
+      "meaning": {
+        "vi": "Khó",
+        "en": "Difficult"
+      }
+    },
+    {
+      "id": "course-19-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "明日は雨が降ると思います。",
+        "kana": "あしたはあめがふるとおもいます。"
+      },
+      "meaning": {
+        "vi": "Tôi nghĩ mai trời mưa.",
+        "en": "I think it will rain tomorrow."
+      }
+    },
+    {
+      "id": "course-19-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "兄は忙しいと言いました。",
+        "kana": "あにはいそがしいといいました。"
+      },
+      "meaning": {
+        "vi": "Anh tôi nói là bận.",
+        "en": "My older brother said he was busy."
+      }
+    },
+    {
+      "id": "course-20-word-01",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "道",
+        "kana": "みち"
+      },
+      "meaning": {
+        "vi": "Đường",
+        "en": "Road"
+      }
+    },
+    {
+      "id": "course-20-word-02",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "曲がる",
+        "kana": "まがる"
+      },
+      "meaning": {
+        "vi": "Rẽ",
+        "en": "Turn"
+      }
+    },
+    {
+      "id": "course-20-word-03",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "雨",
+        "kana": "あめ"
+      },
+      "meaning": {
+        "vi": "Mưa",
+        "en": "Rain"
+      }
+    },
+    {
+      "id": "course-20-word-04",
+      "level": "N5",
+      "category": "vocabulary",
+      "japanese": {
+        "text": "教える",
+        "kana": "おしえる"
+      },
+      "meaning": {
+        "vi": "Dạy, chỉ dẫn",
+        "en": "Teach, tell"
+      }
+    },
+    {
+      "id": "course-20-sentence-01",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "昨日買った本を読みます。",
+        "kana": "きのうかったほんをよみます。"
+      },
+      "meaning": {
+        "vi": "Tôi đọc cuốn sách mua hôm qua.",
+        "en": "I will read the book I bought yesterday."
+      }
+    },
+    {
+      "id": "course-20-sentence-02",
+      "level": "N5",
+      "category": "sentences",
+      "japanese": {
+        "text": "時間があったら、一緒に散歩しましょう。",
+        "kana": "じかんがあったら、いっしょにさんぽしましょう。"
+      },
+      "meaning": {
+        "vi": "Nếu có thời gian thì cùng đi dạo nhé.",
+        "en": "If you have time, let us take a walk."
+      }
+    }
+  ],
+  "courseLessons": [
+    {
+      "id": "course-01",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Giới thiệu bản thân",
+        "en": "Introducing yourself"
+      },
+      "rules": [
+        {
+          "pattern": "N1 は N2 です",
+          "explanation": {
+            "vi": "は đọc là wa khi làm trợ từ chủ đề; です kết thúc câu danh từ lịch sự.",
+            "en": "は marks a topic; です makes a polite noun statement."
+          }
+        },
+        {
+          "pattern": "N ではありません / N ですか",
+          "explanation": {
+            "vi": "Phủ định bằng ではありません (hội thoại: じゃありません). Thêm か để hỏi.",
+            "en": "Use ではありません for negatives; add か for questions."
+          }
+        },
+        {
+          "pattern": "N1 の N2 / ～も",
+          "explanation": {
+            "vi": "の nối quan hệ sở thuộc; も nghĩa là cũng, thay は khi cùng thông tin.",
+            "en": "の links nouns; も means also."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-01-word-01",
+        "course-01-word-02",
+        "course-01-word-03",
+        "course-01-word-04",
+        "course-01-sentence-01",
+        "course-01-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "はじめまして。リンです。",
+          "kana": "はじめまして。りんです。",
+          "meaning": {
+            "vi": "Rất vui được gặp bạn. Tôi là Linh.",
+            "en": "Nice to meet you. I am Linh."
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "私は森です。学生ですか。",
+          "kana": "わたしはもりです。がくせいですか。",
+          "meaning": {
+            "vi": "Tôi là Mori. Bạn là sinh viên à?",
+            "en": "I am Mori. Are you a student?"
+          }
+        },
+        {
+          "speaker": "A",
+          "text": "はい、大学の学生です。",
+          "kana": "はい、だいがくのがくせいです。",
+          "meaning": {
+            "vi": "Vâng, tôi là sinh viên đại học.",
+            "en": "Yes, I am a university student."
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "よろしくお願いします。",
+          "kana": "よろしくおねがいします。",
+          "meaning": {
+            "vi": "Rất mong được giúp đỡ.",
+            "en": "It is a pleasure to meet you."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Linh làm gì?",
+          "en": "What does Linh do?"
+        },
+        "answer": {
+          "vi": "Sinh viên đại học",
+          "en": "A university student"
+        }
+      }
+    },
+    {
+      "id": "course-02",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Đồ vật và chỉ định",
+        "en": "Objects and demonstratives"
+      },
+      "rules": [
+        {
+          "pattern": "これ・それ・あれ",
+          "explanation": {
+            "vi": "これ gần người nói, それ gần người nghe, あれ xa cả hai; dùng độc lập.",
+            "en": "These pronouns refer to things near the speaker, listener, or neither."
+          }
+        },
+        {
+          "pattern": "この・その・あの + N",
+          "explanation": {
+            "vi": "Các từ này phải đi cùng danh từ: この本, không dùng この độc lập.",
+            "en": "These determiners must be followed by a noun."
+          }
+        },
+        {
+          "pattern": "何 / だれ / だれの",
+          "explanation": {
+            "vi": "何 hỏi vật, だれ hỏi người, だれの hỏi của ai.",
+            "en": "Ask what, who, or whose with these question words."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-02-word-01",
+        "course-02-word-02",
+        "course-02-word-03",
+        "course-02-word-04",
+        "course-02-sentence-01",
+        "course-02-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "その傘はだれのですか。",
+          "kana": "そのかさはだれのですか。",
+          "meaning": {
+            "vi": "Cái ô đó của ai?",
+            "en": "Whose umbrella is that?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "私のです。ありがとうございます。",
+          "kana": "わたしのです。ありがとうございます。",
+          "meaning": {
+            "vi": "Của tôi. Cảm ơn bạn.",
+            "en": "It is mine. Thank you."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Cái ô của ai?",
+          "en": "Whose umbrella is it?"
+        },
+        "answer": {
+          "vi": "Của người B",
+          "en": "Speaker B’s"
+        }
+      }
+    },
+    {
+      "id": "course-03",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Địa điểm và mua sắm",
+        "en": "Places and shopping"
+      },
+      "rules": [
+        {
+          "pattern": "ここ・そこ・あそこ・どこ",
+          "explanation": {
+            "vi": "Chỉ nơi này, nơi đó, nơi kia và ở đâu. こちら là cách chỉ hướng/nơi lịch sự.",
+            "en": "Point to places or ask where; こちら is polite."
+          }
+        },
+        {
+          "pattern": "N は 場所 です",
+          "explanation": {
+            "vi": "Nói địa điểm của một cơ sở/người trong ngữ cảnh tìm vị trí.",
+            "en": "State where something or someone is located."
+          }
+        },
+        {
+          "pattern": "いくら / ～をください",
+          "explanation": {
+            "vi": "いくら hỏi giá; Nをください để xin hoặc mua một vật.",
+            "en": "Ask the price with いくら; request an item with をください."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-03-word-01",
+        "course-03-word-02",
+        "course-03-word-03",
+        "course-03-word-04",
+        "course-03-sentence-01",
+        "course-03-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "このパンはいくらですか。",
+          "kana": "このぱんはいくらですか。",
+          "meaning": {
+            "vi": "Bánh này bao nhiêu tiền?",
+            "en": "How much is this bread?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "二百円です。",
+          "kana": "にひゃくえんです。",
+          "meaning": {
+            "vi": "Hai trăm yên.",
+            "en": "It is two hundred yen."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Bánh giá bao nhiêu?",
+          "en": "How much is the bread?"
+        },
+        "answer": {
+          "vi": "200 yên",
+          "en": "200 yen"
+        }
+      }
+    },
+    {
+      "id": "course-04",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Giờ và lịch sinh hoạt",
+        "en": "Time and daily routines"
+      },
+      "rules": [
+        {
+          "pattern": "～時～分 / ～曜日",
+          "explanation": {
+            "vi": "Học cách đọc giờ, phút, thứ; chú ý よじ, しちじ, くじ và biến âm của 分.",
+            "en": "Learn hours, minutes and weekdays, including irregular readings."
+          }
+        },
+        {
+          "pattern": "Vます・ません・ました・ませんでした",
+          "explanation": {
+            "vi": "Bốn dạng lịch sự: hiện tại/tương lai, phủ định, quá khứ, phủ định quá khứ.",
+            "en": "Four polite verb forms: nonpast, negative, past, past negative."
+          }
+        },
+        {
+          "pattern": "時刻 に / ～から～まで",
+          "explanation": {
+            "vi": "に chỉ mốc giờ cụ thể; から là từ, まで là đến. 今日, 毎日 thường không dùng に.",
+            "en": "に marks specific times; から and まで mark endpoints."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-04-word-01",
+        "course-04-word-02",
+        "course-04-word-03",
+        "course-04-word-04",
+        "course-04-sentence-01",
+        "course-04-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "明日は何時に起きますか。",
+          "kana": "あしたはなんじにおきますか。",
+          "meaning": {
+            "vi": "Mai bạn dậy lúc mấy giờ?",
+            "en": "What time will you get up tomorrow?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "七時に起きます。",
+          "kana": "しちじにおきます。",
+          "meaning": {
+            "vi": "Tôi dậy lúc 7 giờ.",
+            "en": "I will get up at seven."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Ngày mai B dậy lúc nào?",
+          "en": "When will B get up tomorrow?"
+        },
+        "answer": {
+          "vi": "7 giờ",
+          "en": "At seven"
+        }
+      }
+    },
+    {
+      "id": "course-05",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Đi lại",
+        "en": "Travel and transport"
+      },
+      "rules": [
+        {
+          "pattern": "場所 に／へ 行きます",
+          "explanation": {
+            "vi": "に nhấn đích đến; へ (đọc e) nhấn hướng. Đi/đến/về dùng 行く・来る・帰る.",
+            "en": "に marks destination; へ marks direction."
+          }
+        },
+        {
+          "pattern": "乗り物 で / 人 と",
+          "explanation": {
+            "vi": "で chỉ phương tiện, と chỉ người đi cùng. Đi bộ dùng 歩いて.",
+            "en": "で marks transport; と marks a companion; 歩いて means on foot."
+          }
+        },
+        {
+          "pattern": "いつ / どこへも行きません",
+          "explanation": {
+            "vi": "いつ hỏi khi nào. Từ hỏi + も + phủ định biểu đạt không đâu/không ai.",
+            "en": "いつ asks when; question word + も with a negative expresses none."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-05-word-01",
+        "course-05-word-02",
+        "course-05-word-03",
+        "course-05-word-04",
+        "course-05-sentence-01",
+        "course-05-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "日曜日、どこへ行きますか。",
+          "kana": "にちようび、どこへいきますか。",
+          "meaning": {
+            "vi": "Chủ nhật bạn đi đâu?",
+            "en": "Where will you go on Sunday?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "妹と海へ行きます。",
+          "kana": "いもうととうみへいきます。",
+          "meaning": {
+            "vi": "Tôi đi biển với em gái.",
+            "en": "I will go to the sea with my younger sister."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B đi biển với ai?",
+          "en": "Who will B go to the sea with?"
+        },
+        "answer": {
+          "vi": "Em gái",
+          "en": "A younger sister"
+        }
+      }
+    },
+    {
+      "id": "course-06",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Hoạt động và lời mời",
+        "en": "Activities and invitations"
+      },
+      "rules": [
+        {
+          "pattern": "N を V / 場所 で V",
+          "explanation": {
+            "vi": "を (đọc o) đánh dấu đối tượng; で đánh dấu nơi hành động.",
+            "en": "を marks an object; で marks the location of an action."
+          }
+        },
+        {
+          "pattern": "Vませんか / Vましょう",
+          "explanation": {
+            "vi": "ませんか là lời mời; ましょう đề nghị cùng làm.",
+            "en": "Invite someone with ませんか; suggest doing something together with ましょう."
+          }
+        },
+        {
+          "pattern": "何を / 何も～ません",
+          "explanation": {
+            "vi": "何を hỏi làm/ăn/mua gì; 何も kết hợp phủ định để nói không gì cả.",
+            "en": "何を asks about an object; 何も with a negative means nothing."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-06-word-01",
+        "course-06-word-02",
+        "course-06-word-03",
+        "course-06-word-04",
+        "course-06-sentence-01",
+        "course-06-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "明日、公園で写真を撮りませんか。",
+          "kana": "あした、こうえんでしゃしんをとりませんか。",
+          "meaning": {
+            "vi": "Mai cùng chụp ảnh ở công viên nhé?",
+            "en": "Shall we take photos at the park tomorrow?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "いいですね。行きましょう。",
+          "kana": "いいですね。いきましょう。",
+          "meaning": {
+            "vi": "Hay đấy. Cùng đi nào.",
+            "en": "Sounds good. Let us go."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Hai người định làm gì?",
+          "en": "What will they do?"
+        },
+        "answer": {
+          "vi": "Chụp ảnh ở công viên",
+          "en": "Take photos at the park"
+        }
+      }
+    },
+    {
+      "id": "course-07",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Công cụ và trao nhận",
+        "en": "Tools and giving"
+      },
+      "rules": [
+        {
+          "pattern": "道具／言語 で",
+          "explanation": {
+            "vi": "で chỉ công cụ hoặc ngôn ngữ sử dụng.",
+            "en": "で marks a tool or language used."
+          }
+        },
+        {
+          "pattern": "人 に あげます／もらいます",
+          "explanation": {
+            "vi": "あげる: người cho là chủ ngữ; もらう: người nhận là chủ ngữ, に／から chỉ nguồn nhận.",
+            "en": "あげる describes giving; もらう describes receiving from someone."
+          }
+        },
+        {
+          "pattern": "もう Vました / まだです",
+          "explanation": {
+            "vi": "もう + quá khứ hỏi/diễn đạt đã làm xong; まだです là chưa.",
+            "en": "もう with a past verb means already; まだです means not yet."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-07-word-01",
+        "course-07-word-02",
+        "course-07-word-03",
+        "course-07-word-04",
+        "course-07-sentence-01",
+        "course-07-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "もう母に贈り物を送りましたか。",
+          "kana": "もうははにおくりものをおくりましたか。",
+          "meaning": {
+            "vi": "Bạn đã gửi quà cho mẹ chưa?",
+            "en": "Have you sent your mother a gift yet?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "いいえ、まだです。明日送ります。",
+          "kana": "いいえ、まだです。あしたおくります。",
+          "meaning": {
+            "vi": "Chưa. Mai tôi gửi.",
+            "en": "Not yet. I will send it tomorrow."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B gửi quà khi nào?",
+          "en": "When will B send the gift?"
+        },
+        "answer": {
+          "vi": "Ngày mai",
+          "en": "Tomorrow"
+        }
+      }
+    },
+    {
+      "id": "course-08",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Miêu tả bằng tính từ",
+        "en": "Adjectives"
+      },
+      "rules": [
+        {
+          "pattern": "い形容詞 / な形容詞",
+          "explanation": {
+            "vi": "い: 高い本; な: 静かな部屋. きれい là tính từ な dù kết thúc bằng い.",
+            "en": "Use an i-adjective directly before a noun; add な for na-adjectives."
+          }
+        },
+        {
+          "pattern": "高くない / 静かではありません",
+          "explanation": {
+            "vi": "Tính từ い bỏ い + くない; tính từ な phủ định như danh từ. いい→よくない.",
+            "en": "I-adjectives use くない; na-adjectives use noun-style negatives."
+          }
+        },
+        {
+          "pattern": "とても / あまり～ない / どんな N",
+          "explanation": {
+            "vi": "とても: rất; あまり + phủ định: không lắm; どんな: loại/như thế nào.",
+            "en": "Express very, not very, and ask what kind."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-08-word-01",
+        "course-08-word-02",
+        "course-08-word-03",
+        "course-08-word-04",
+        "course-08-sentence-01",
+        "course-08-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "新しい部屋はどうですか。",
+          "kana": "あたらしいへやはどうですか。",
+          "meaning": {
+            "vi": "Phòng mới thế nào?",
+            "en": "How is your new room?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "狭いですが、とても便利です。",
+          "kana": "せまいですが、とてもべんりです。",
+          "meaning": {
+            "vi": "Hẹp nhưng rất tiện.",
+            "en": "It is small but very convenient."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Phòng mới thế nào?",
+          "en": "What is the new room like?"
+        },
+        "answer": {
+          "vi": "Hẹp nhưng tiện lợi",
+          "en": "Small but convenient"
+        }
+      }
+    },
+    {
+      "id": "course-09",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Sở thích, khả năng và lý do",
+        "en": "Preferences and reasons"
+      },
+      "rules": [
+        {
+          "pattern": "N が 好き／上手／分かります",
+          "explanation": {
+            "vi": "が thường đánh dấu đối tượng của thích, giỏi và hiểu.",
+            "en": "が commonly marks what one likes, is good at, or understands."
+          }
+        },
+        {
+          "pattern": "よく・少し・全然～ない",
+          "explanation": {
+            "vi": "Chỉ mức độ: tốt/nhiều, một chút, hoàn toàn không (kèm phủ định).",
+            "en": "Express degree: well, a little, and not at all."
+          }
+        },
+        {
+          "pattern": "文 から / どうして",
+          "explanation": {
+            "vi": "から nối lý do với kết quả; どうして hỏi vì sao.",
+            "en": "から gives a reason; どうして asks why."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-09-word-01",
+        "course-09-word-02",
+        "course-09-word-03",
+        "course-09-word-04",
+        "course-09-sentence-01",
+        "course-09-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "一緒に映画を見ませんか。",
+          "kana": "いっしょにえいがをみませんか。",
+          "meaning": {
+            "vi": "Cùng xem phim nhé?",
+            "en": "Would you like to watch a film together?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "すみません。明日は試験ですから、勉強します。",
+          "kana": "すみません。あしたはしけんですから、べんきょうします。",
+          "meaning": {
+            "vi": "Xin lỗi. Vì mai thi nên tôi học.",
+            "en": "Sorry, I have an exam tomorrow, so I will study."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Vì sao B không đi xem phim?",
+          "en": "Why will B not watch the film?"
+        },
+        "answer": {
+          "vi": "Ngày mai có thi",
+          "en": "There is an exam tomorrow"
+        }
+      }
+    },
+    {
+      "id": "course-10",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Tồn tại và vị trí",
+        "en": "Existence and position"
+      },
+      "rules": [
+        {
+          "pattern": "場所 に N が あります／います",
+          "explanation": {
+            "vi": "あります cho vật/cây; います cho người và động vật. に chỉ nơi tồn tại.",
+            "en": "Use あります for things and plants, います for people and animals."
+          }
+        },
+        {
+          "pattern": "N は 場所 に あります／います",
+          "explanation": {
+            "vi": "Đưa vật/người đã biết lên làm chủ đề khi hỏi hoặc nói vị trí.",
+            "en": "Use は for a known topic when stating its location."
+          }
+        },
+        {
+          "pattern": "上・下・前・後ろ・隣・中 / や～など",
+          "explanation": {
+            "vi": "Nの + từ vị trí. や liệt kê vài ví dụ, と liệt kê rõ các đối tượng.",
+            "en": "Use の with position nouns; や gives a nonexhaustive list."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-10-word-01",
+        "course-10-word-02",
+        "course-10-word-03",
+        "course-10-word-04",
+        "course-10-sentence-01",
+        "course-10-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "猫はどこにいますか。",
+          "kana": "ねこはどこにいますか。",
+          "meaning": {
+            "vi": "Mèo ở đâu?",
+            "en": "Where is the cat?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "椅子の下にいます。",
+          "kana": "いすのしたにいます。",
+          "meaning": {
+            "vi": "Ở dưới ghế.",
+            "en": "It is under the chair."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Mèo ở đâu?",
+          "en": "Where is the cat?"
+        },
+        "answer": {
+          "vi": "Dưới ghế",
+          "en": "Under the chair"
+        }
+      }
+    },
+    {
+      "id": "course-11",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Số lượng và khoảng thời gian",
+        "en": "Counting and duration"
+      },
+      "rules": [
+        {
+          "pattern": "数 + 助数詞",
+          "explanation": {
+            "vi": "Đếm vật: つ, người: 人, vật mỏng: 枚, máy/xe: 台. Chú ý 一人ひとり・二人ふたり.",
+            "en": "Use appropriate counters and learn irregular readings."
+          }
+        },
+        {
+          "pattern": "期間 V / 期間 に 回数",
+          "explanation": {
+            "vi": "Khoảng thời gian thường không dùng に; に đánh dấu tần suất trên mỗi khoảng.",
+            "en": "Durations usually take no に; に marks frequency per period."
+          }
+        },
+        {
+          "pattern": "どのくらい / ～だけ",
+          "explanation": {
+            "vi": "Hỏi bao lâu/bao nhiêu bằng どのくらい; だけ nghĩa là chỉ.",
+            "en": "Ask duration with どのくらい; だけ means only."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-11-word-01",
+        "course-11-word-02",
+        "course-11-word-03",
+        "course-11-word-04",
+        "course-11-sentence-01",
+        "course-11-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "毎日どのくらい勉強しますか。",
+          "kana": "まいにちどのくらいべんきょうしますか。",
+          "meaning": {
+            "vi": "Mỗi ngày bạn học bao lâu?",
+            "en": "How long do you study every day?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "一時間ぐらいです。",
+          "kana": "いちじかんぐらいです。",
+          "meaning": {
+            "vi": "Khoảng một giờ.",
+            "en": "About an hour."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B học bao lâu mỗi ngày?",
+          "en": "How long does B study each day?"
+        },
+        "answer": {
+          "vi": "Khoảng một giờ",
+          "en": "About an hour"
+        }
+      }
+    },
+    {
+      "id": "course-12",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Quá khứ và so sánh",
+        "en": "Past tense and comparisons"
+      },
+      "rules": [
+        {
+          "pattern": "N／な形容詞 でした / い形容詞 ～かった",
+          "explanation": {
+            "vi": "Quá khứ: 雨でした, 静かでした, 暑かったです. Phủ định: ではありませんでした / くなかったです.",
+            "en": "Nouns and na-adjectives use でした; i-adjectives use かったです."
+          }
+        },
+        {
+          "pattern": "A は B より～ / B より A のほうが～",
+          "explanation": {
+            "vi": "より chỉ đối tượng làm mốc so sánh. のほうが nhấn lựa chọn hơn.",
+            "en": "より marks the comparison standard; のほうが marks the preferred side."
+          }
+        },
+        {
+          "pattern": "A と B と どちら / ～で 何が一番",
+          "explanation": {
+            "vi": "どちら so sánh hai lựa chọn; 一番 chỉ cao nhất trong phạm vi.",
+            "en": "Use どちら for two choices and 一番 for a superlative."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-12-word-01",
+        "course-12-word-02",
+        "course-12-word-03",
+        "course-12-word-04",
+        "course-12-sentence-01",
+        "course-12-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "春と秋とどちらが好きですか。",
+          "kana": "はるとあきとどちらがすきですか。",
+          "meaning": {
+            "vi": "Bạn thích xuân hay thu hơn?",
+            "en": "Do you prefer spring or autumn?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "秋のほうが好きです。涼しいですから。",
+          "kana": "あきのほうがすきです。すずしいですから。",
+          "meaning": {
+            "vi": "Tôi thích thu hơn. Vì trời mát.",
+            "en": "I prefer autumn because it is cool."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B thích mùa nào hơn?",
+          "en": "Which season does B prefer?"
+        },
+        "answer": {
+          "vi": "Mùa thu",
+          "en": "Autumn"
+        }
+      }
+    },
+    {
+      "id": "course-13",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Mong muốn và mục đích",
+        "en": "Wishes and purpose"
+      },
+      "rules": [
+        {
+          "pattern": "N が欲しい / Vます bỏます + たい",
+          "explanation": {
+            "vi": "欲しい muốn có vật; たい muốn làm. たい chia giống tính từ い.",
+            "en": "欲しい expresses wanting a thing; たい expresses wanting to act."
+          }
+        },
+        {
+          "pattern": "場所 へ Vます bỏます に 行く",
+          "explanation": {
+            "vi": "に sau gốc ます chỉ mục đích di chuyển: 買いに行く.",
+            "en": "A verb stem followed by に indicates the purpose of going."
+          }
+        },
+        {
+          "pattern": "どこか / 何か",
+          "explanation": {
+            "vi": "Từ hỏi + か diễn đạt một nơi/một thứ chưa xác định.",
+            "en": "Question word + か expresses an unspecified place or thing."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-13-word-01",
+        "course-13-word-02",
+        "course-13-word-03",
+        "course-13-word-04",
+        "course-13-sentence-01",
+        "course-13-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "何か飲みたいですか。",
+          "kana": "なにかのみたいですか。",
+          "meaning": {
+            "vi": "Bạn muốn uống gì không?",
+            "en": "Would you like something to drink?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "冷たいお茶を飲みたいです。",
+          "kana": "つめたいおちゃをのみたいです。",
+          "meaning": {
+            "vi": "Tôi muốn uống trà lạnh.",
+            "en": "I would like cold tea."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B muốn uống gì?",
+          "en": "What would B like to drink?"
+        },
+        "answer": {
+          "vi": "Trà lạnh",
+          "en": "Cold tea"
+        }
+      }
+    },
+    {
+      "id": "course-14",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Thể て và yêu cầu",
+        "en": "Te-form and requests"
+      },
+      "rules": [
+        {
+          "pattern": "Vて",
+          "explanation": {
+            "vi": "Nhóm 1: うつる→って, むぶぬ→んで, く→いて, ぐ→いで, す→して; 行く→行って. Nhóm 2 bỏる+て; する→して; 来る→来て.",
+            "en": "Learn te-form by verb group, including 行く, する and 来る."
+          }
+        },
+        {
+          "pattern": "Vてください / Vましょうか",
+          "explanation": {
+            "vi": "てください yêu cầu; ましょうか đề nghị giúp. Chú ý mức độ lịch sự theo hoàn cảnh.",
+            "en": "てください requests an action; ましょうか offers help."
+          }
+        },
+        {
+          "pattern": "Vています",
+          "explanation": {
+            "vi": "Diễn tả hành động đang diễn ra ở thời điểm nói.",
+            "en": "Use ています for an action in progress."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-14-word-01",
+        "course-14-word-02",
+        "course-14-word-03",
+        "course-14-word-04",
+        "course-14-sentence-01",
+        "course-14-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "荷物を持ちましょうか。",
+          "kana": "にもつをもちましょうか。",
+          "meaning": {
+            "vi": "Để tôi mang hành lý giúp nhé?",
+            "en": "Shall I carry your luggage?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "ありがとうございます。お願いします。",
+          "kana": "ありがとうございます。おねがいします。",
+          "meaning": {
+            "vi": "Cảm ơn. Nhờ bạn nhé.",
+            "en": "Thank you. Yes, please."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "A đề nghị giúp việc gì?",
+          "en": "What help does A offer?"
+        },
+        "answer": {
+          "vi": "Mang hành lý",
+          "en": "Carrying luggage"
+        }
+      }
+    },
+    {
+      "id": "course-15",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Cho phép, cấm và nối hành động",
+        "en": "Permission and sequencing"
+      },
+      "rules": [
+        {
+          "pattern": "Vてもいい / Vてはいけない",
+          "explanation": {
+            "vi": "てもいい cho phép; てはいけない cấm. Không dùng câu cấm tùy tiện với người trên.",
+            "en": "Express permission with てもいい and prohibition with てはいけない."
+          }
+        },
+        {
+          "pattern": "Vています: trạng thái / 知っています",
+          "explanation": {
+            "vi": "Còn chỉ thói quen, nghề nghiệp hoặc trạng thái kéo dài. Phủ định của 知っています thường là 知りません.",
+            "en": "ています can express ongoing states; the negative of 知っています is usually 知りません."
+          }
+        },
+        {
+          "pattern": "Vて、V / Vてから、V / 形容詞 nối",
+          "explanation": {
+            "vi": "て nối chuỗi; てから nhấn làm sau khi xong. い→くて, な／N→で để nối miêu tả.",
+            "en": "Connect actions with て or てから; connect adjectives with くて or で."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-15-word-01",
+        "course-15-word-02",
+        "course-15-word-03",
+        "course-15-word-04",
+        "course-15-sentence-01",
+        "course-15-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "このパソコンを使ってもいいですか。",
+          "kana": "このぱそこんをつかってもいいですか。",
+          "meaning": {
+            "vi": "Tôi dùng máy tính này được không?",
+            "en": "May I use this computer?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "はい、どうぞ。でも、ここで食べてはいけません。",
+          "kana": "はい、どうぞ。でも、ここでたべてはいけません。",
+          "meaning": {
+            "vi": "Vâng, mời dùng. Nhưng không được ăn ở đây.",
+            "en": "Yes, go ahead. But eating here is not allowed."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Ở đây không được làm gì?",
+          "en": "What is not allowed here?"
+        },
+        "answer": {
+          "vi": "Ăn",
+          "en": "Eating"
+        }
+      }
+    },
+    {
+      "id": "course-16",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Thể ない và nghĩa vụ",
+        "en": "Negative forms and obligations"
+      },
+      "rules": [
+        {
+          "pattern": "Vない",
+          "explanation": {
+            "vi": "Nhóm 1 đổi hàngう sangあ+ない (う→わ); nhóm 2 bỏる+ない; する→しない; 来る→こない; ある→ない.",
+            "en": "Form the negative by verb group; learn irregular forms."
+          }
+        },
+        {
+          "pattern": "Vないでください",
+          "explanation": {
+            "vi": "Yêu cầu không làm điều gì.",
+            "en": "Ask someone not to do something."
+          }
+        },
+        {
+          "pattern": "Vなければなりません / Vなくてもいい",
+          "explanation": {
+            "vi": "Bỏ い cuối ない để tạo なければなりません (phải) và なくてもいい (không cần).",
+            "en": "Express obligation or lack of necessity from the negative stem."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-16-word-01",
+        "course-16-word-02",
+        "course-16-word-03",
+        "course-16-word-04",
+        "course-16-sentence-01",
+        "course-16-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "明日も来なければなりませんか。",
+          "kana": "あしたもこなければなりませんか。",
+          "meaning": {
+            "vi": "Ngày mai tôi cũng phải đến à?",
+            "en": "Must I come tomorrow too?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "いいえ、来なくてもいいです。",
+          "kana": "いいえ、こなくてもいいです。",
+          "meaning": {
+            "vi": "Không, không cần đến.",
+            "en": "No, you do not have to come."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Ngày mai A có bắt buộc đến không?",
+          "en": "Must A come tomorrow?"
+        },
+        "answer": {
+          "vi": "Không",
+          "en": "No"
+        }
+      }
+    },
+    {
+      "id": "course-17",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Thể từ điển, khả năng và sở thích",
+        "en": "Ability and hobbies"
+      },
+      "rules": [
+        {
+          "pattern": "V辞書形 + ことができます",
+          "explanation": {
+            "vi": "こと danh từ hóa hành động, できます chỉ có thể làm.",
+            "en": "Nominalize a verb with こと to express ability using できます."
+          }
+        },
+        {
+          "pattern": "趣味は V辞書形 + ことです",
+          "explanation": {
+            "vi": "Diễn đạt sở thích bằng hành động được danh từ hóa.",
+            "en": "Describe a hobby with a nominalized action."
+          }
+        },
+        {
+          "pattern": "V辞書形／Nの／期間 + 前に",
+          "explanation": {
+            "vi": "Trước khi làm V, trước N, hoặc cách đây một khoảng thời gian.",
+            "en": "前に expresses before an action or noun, or a period ago."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-17-word-01",
+        "course-17-word-02",
+        "course-17-word-03",
+        "course-17-word-04",
+        "course-17-sentence-01",
+        "course-17-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "趣味は何ですか。",
+          "kana": "しゅみはなんですか。",
+          "meaning": {
+            "vi": "Sở thích của bạn là gì?",
+            "en": "What is your hobby?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "写真を撮ることです。",
+          "kana": "しゃしんをとることです。",
+          "meaning": {
+            "vi": "Là chụp ảnh.",
+            "en": "Taking photographs."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Sở thích của B là gì?",
+          "en": "What is B’s hobby?"
+        },
+        "answer": {
+          "vi": "Chụp ảnh",
+          "en": "Taking photographs"
+        }
+      }
+    },
+    {
+      "id": "course-18",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Thể た, kinh nghiệm và thay đổi",
+        "en": "Experience and change"
+      },
+      "rules": [
+        {
+          "pattern": "Vた / Vたことがあります",
+          "explanation": {
+            "vi": "Thể た tạo tương tự て: て→た, で→だ. たことがある chỉ kinh nghiệm đã từng.",
+            "en": "Form た like て; たことがある expresses experience."
+          }
+        },
+        {
+          "pattern": "Vたり、Vたりします",
+          "explanation": {
+            "vi": "Liệt kê một số hoạt động tiêu biểu, không nhất thiết theo thứ tự.",
+            "en": "List representative actions with たり."
+          }
+        },
+        {
+          "pattern": "い→く／な→に／Nに + なります",
+          "explanation": {
+            "vi": "Diễn tả trở nên: 暖かくなる, 元気になる, 先生になる.",
+            "en": "Use the appropriate adverbial form with なります for change."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-18-word-01",
+        "course-18-word-02",
+        "course-18-word-03",
+        "course-18-word-04",
+        "course-18-sentence-01",
+        "course-18-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "雪を見たことがありますか。",
+          "kana": "ゆきをみたことがありますか。",
+          "meaning": {
+            "vi": "Bạn từng thấy tuyết chưa?",
+            "en": "Have you ever seen snow?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "はい、去年北海道で見ました。",
+          "kana": "はい、きょねんほっかいどうでみました。",
+          "meaning": {
+            "vi": "Rồi, năm ngoái tôi thấy ở Hokkaido.",
+            "en": "Yes, I saw it in Hokkaido last year."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B thấy tuyết ở đâu?",
+          "en": "Where did B see snow?"
+        },
+        "answer": {
+          "vi": "Hokkaido",
+          "en": "In Hokkaido"
+        }
+      }
+    },
+    {
+      "id": "course-19",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Thể thường và truyền đạt ý nghĩ",
+        "en": "Plain forms and opinions"
+      },
+      "rules": [
+        {
+          "pattern": "普通形",
+          "explanation": {
+            "vi": "Động từ: 行く・行かない・行った・行かなかった. N／な: だ・じゃない・だった・じゃなかった. い: 高い・高くない・高かった・高くなかった.",
+            "en": "Learn the four plain forms of verbs, nouns and adjectives."
+          }
+        },
+        {
+          "pattern": "普通形 + と思います／と言いました",
+          "explanation": {
+            "vi": "と trích nội dung suy nghĩ/lời nói. Danh từ và tính từ な khẳng định hiện tại cần だ trước と.",
+            "en": "と quotes thoughts or speech; noun and na-adjective statements require だ."
+          }
+        },
+        {
+          "pattern": "普通形 + でしょう？",
+          "explanation": {
+            "vi": "Xác nhận điều người nói dự đoán người nghe đồng ý. Với N／な hiện tại bỏ だ trước でしょう.",
+            "en": "Seek agreement with でしょう; omit だ before it."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-19-word-01",
+        "course-19-word-02",
+        "course-19-word-03",
+        "course-19-word-04",
+        "course-19-sentence-01",
+        "course-19-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "明日の試験は難しいと思いますか。",
+          "kana": "あしたのしけんはむずかしいとおもいますか。",
+          "meaning": {
+            "vi": "Bạn nghĩ bài thi mai khó không?",
+            "en": "Do you think tomorrow’s exam will be difficult?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "いいえ、あまり難しくないと思います。",
+          "kana": "いいえ、あまりむずかしくないとおもいます。",
+          "meaning": {
+            "vi": "Không, tôi nghĩ không khó lắm.",
+            "en": "No, I think it will not be very difficult."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "B nghĩ bài thi thế nào?",
+          "en": "What does B think about the exam?"
+        },
+        "answer": {
+          "vi": "Không khó lắm",
+          "en": "It will not be very difficult"
+        }
+      }
+    },
+    {
+      "id": "course-20",
+      "level": "N5",
+      "category": "grammar",
+      "title": {
+        "vi": "Bổ nghĩa, thời điểm và điều kiện",
+        "en": "Modifying nouns, time and conditions"
+      },
+      "rules": [
+        {
+          "pattern": "普通形 + N / ～とき",
+          "explanation": {
+            "vi": "Mệnh đề đứng trước danh từ để bổ nghĩa: 昨日買った本. とき cũng là danh từ; Nのとき, な形容詞なとき.",
+            "en": "A plain clause modifies a following noun; とき means when."
+          }
+        },
+        {
+          "pattern": "V辞書形 と / 普通形過去 + ら",
+          "explanation": {
+            "vi": "と thường chỉ hệ quả tự nhiên/lặp lại; たら chỉ nếu/khi điều kiện xảy ra, dùng được với lời mời/yêu cầu.",
+            "en": "と expresses regular consequences; たら expresses if or when."
+          }
+        },
+        {
+          "pattern": "Vても / 人が Vてくれます / Vてあげる・もらう",
+          "explanation": {
+            "vi": "ても: dù có. くれる chỉ ai cho mình; てくれる làm giúp mình; てあげる làm giúp người; てもらう nhận sự giúp đỡ.",
+            "en": "ても means even if; giving verbs with て describe favors."
+          }
+        }
+      ],
+      "itemIds": [
+        "course-20-word-01",
+        "course-20-word-02",
+        "course-20-word-03",
+        "course-20-word-04",
+        "course-20-sentence-01",
+        "course-20-sentence-02"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "雨が降ったら、どうしますか。",
+          "kana": "あめがふったら、どうしますか。",
+          "meaning": {
+            "vi": "Nếu mưa thì làm gì?",
+            "en": "What will you do if it rains?"
+          }
+        },
+        {
+          "speaker": "B",
+          "text": "家で本を読みます。",
+          "kana": "いえでほんをよみます。",
+          "meaning": {
+            "vi": "Tôi đọc sách ở nhà.",
+            "en": "I will read a book at home."
+          }
+        }
+      ],
+      "listening": {
+        "question": {
+          "vi": "Nếu mưa B làm gì?",
+          "en": "What will B do if it rains?"
+        },
+        "answer": {
+          "vi": "Đọc sách ở nhà",
+          "en": "Read a book at home"
+        }
+      }
     }
   ]
 }
