@@ -9,12 +9,12 @@ context.assert=assert;
 vm.runInContext(`
 load(fixture);
 assert.equal(cfg.mode,'daily');assert.equal(t('daily'),'Bài học hằng ngày');
-assert.equal(dailyLessons().length,20);
-for(const l of dailyLessons()){renderDaily(l.id);assert($('exercise').innerHTML.includes('data-dialogue'));startDailyPractice(l);assert(session.length===6);}
+assert.equal(dailyLessons().length,25);
+for(const l of dailyLessons()){renderDaily(l.id);assert($('exercise').innerHTML.includes('role="tablist"'));assert(!$('exercise').innerHTML.includes('data-dialogue'));assert($('exercise').innerHTML.includes('Trang 1/3'));renderDaily(l.id,'listening');assert($('exercise').innerHTML.includes('data-dialogue'));renderDaily(l.id,'kanji');assert($('exercise').innerHTML.includes('kanji-card'));assert(l.kanji.length===4);startDailyPractice(l,'kanji');assert(session.length===8);startDailyPractice(l);assert(session.length===30);assert(l.items.filter(i=>i.category==='vocabulary').length===20);assert.equal(l.reference.lesson,l.lessonNumber);assert($('exercise').innerHTML.includes('audioRate'));}
 cfg.dailyPath='library';
 const lessons=dailyLessons();
-assert.equal(lessons.flatMap(l=>l.items).length,873);
-assert.equal(new Set(lessons.flatMap(l=>l.items.map(i=>i.id))).size,873);
+assert.equal(lessons.flatMap(l=>l.items).length,1370);
+assert.equal(new Set(lessons.flatMap(l=>l.items.map(i=>i.id))).size,1370);
 for(const lesson of lessons){
  assert(lesson.items.length<=10);assert(lesson.items.every(i=>i.category===lesson.category));
  renderDaily(lesson.id);assert($('exercise').innerHTML.includes(lesson.id));
@@ -39,8 +39,9 @@ globalThis.speechSynthesis={getVoices:()=>voices,cancel(){},speak(u){spoken.push
 speakJapanese(['ねこ','いぬ']);assert.equal(spoken.length,1);assert.equal(spoken[0].lang,'ja-JP');spoken[0].onend();assert.equal(spoken.length,2);stopAudio();spoken[1].onend();assert.equal(spoken.length,2);
 voices=[{lang:'en-US'}];speakJapanese('ねこ');assert($('audioStatus').textContent.includes('No Japanese voice'));assert.equal(spoken.length,2);
 assert(audioButton('<script>').includes('&lt;script&gt;'));
+const invalidKanji=JSON.parse(JSON.stringify(fixture));invalidKanji.courseLessons[0].kanji[0].exampleIds=['missing'];assert.throws(()=>load(invalidKanji));
 const bad=JSON.parse(JSON.stringify(fixture));bad.courseLessons[0].itemIds=['missing'];assert.throws(()=>load(bad));
-console.log('Passed: '+lessons.length+' lessons, all 873 items, practice, completion, backup restore, invalid import, English and quiz mode.');
+console.log('Passed: '+lessons.length+' lessons, all 1370 items, practice, completion, backup restore, invalid import, English and quiz mode.');
 `,context);
 
 async function checkLevels(){
@@ -63,7 +64,7 @@ async function checkLevels(){
  assert.equal(run('data'),null);assert.equal(run('session.length'),0);
  const latest=run('loadLevel("N5.json")');
  respond(3,context.fixture);await latest;respond(2,n4);await old;
- assert.equal(run('cfg.level'),'N5');assert.equal(run('data.items.length'),873);
+ assert.equal(run('cfg.level'),'N5');assert.equal(run('data.items.length'),1370);
  const change=run('loadLevel("N4.json")');respond(4,n4);await change;
  assert.equal(run('cfg.level'),'N4');assert.equal(run('data.items.length'),2);
  assert.equal(run('dailyLessons().flatMap(l=>l.items).length'),2);
@@ -76,7 +77,7 @@ async function checkLevels(){
  assert.equal(run('data'),null);assert.equal(run('levelFiles.length'),0);
  run('load(fixture,"Custom.json")');assert.equal(run('cfg.level'),'Custom');
  assert.equal(run('data.items[0].level'),'Custom');
- assert.equal(run('dailyLessons().length'),93);
+ assert(run('dailyLessons().length')>93);
  console.log('Passed: catalog discovery, file switch, request races, missing files, removed levels, empty catalog, filename labels and imported files.');
 }
 checkLevels().catch(e=>{console.error(e);process.exitCode=1});

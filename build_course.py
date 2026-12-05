@@ -184,4 +184,5 @@ def build_course():
         unit['title']['en'] = title
         unit['listening']['question']['en'] = question
         unit['listening']['answer']['en'] = answer
-    return lessons, items
+    from course_sequence import expand_course
+    return expand_course(lessons, items)

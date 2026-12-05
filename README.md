@@ -1,6 +1,6 @@
 # learn_jp
 
-Ứng dụng học tiếng Nhật N5 bằng HTML, CSS và JavaScript thuần. Dữ liệu hiện có 873 mục, hỗ trợ giao diện tiếng Việt và tiếng Anh.
+Ứng dụng học tiếng Nhật N5 bằng HTML, CSS và JavaScript thuần. Dữ liệu hiện có 1.370 mục, hỗ trợ giao diện tiếng Việt và tiếng Anh.
 
 ## Chạy local
 
@@ -12,7 +12,7 @@ Mở http://localhost:8000. Nếu mở trực tiếp `index.html`, có thể dù
 
 ## Bài học hằng ngày
 
-Chọn chế độ **Bài học hằng ngày**. Nội dung theo trình độ được chia theo thứ tự chủ đề trong dữ liệu, mỗi bài tối đa 10 mục (kho hiện có 93 bài). Chọn lộ trình kho để học dạng này; lộ trình mặc định là khóa học sơ cấp có hội thoại. Có thể chọn bất kỳ bài nào trong danh sách ngày học.
+Chọn chế độ **Bài học hằng ngày**. Nội dung theo trình độ được chia theo thứ tự chủ đề trong dữ liệu, mỗi bài tối đa 10 mục (kho hiện có 142 bài). Chọn lộ trình kho để học dạng này; lộ trình mặc định là khóa học sơ cấp có hội thoại. Có thể chọn bất kỳ bài nào trong danh sách ngày học.
 
 1. Đọc từ/cụm từ, cách đọc, nghĩa, ghi chú và các thể nếu có.
 2. Chọn **Luyện tập bài này** để luyện các mục vừa học, tối đa 30 câu.
@@ -33,7 +33,7 @@ Tiến độ câu hỏi, bài học và cài đặt được lưu trong trình d
 
 ## Khóa học sơ cấp và phần nghe
 
-Trong **Bài học hằng ngày → Lộ trình**, chọn **Khóa học sơ cấp có hội thoại** để học 20 bài tự biên soạn: giải thích ngữ pháp, 80 mục từ vựng, 40 câu ví dụ, 20 hội thoại và câu hỏi nghe hiểu. Chủ đề gồm giới thiệu, chỉ định, địa điểm, thời gian, đi lại, hoạt động, trao nhận, tính từ, lý do, tồn tại, đếm, so sánh, mong muốn, các thể động từ, khả năng, kinh nghiệm, thể thường và điều kiện. Đây là tài liệu sơ cấp bổ trợ, không khẳng định bao phủ toàn bộ đề thi N5 hoặc thay thế sách.
+Trong **Bài học hằng ngày → Lộ trình**, chọn **Khóa học sơ cấp có hội thoại** để học theo 25 chủ điểm của Minna no Nihongo Sơ cấp I, ấn bản 2. Mỗi bài có 20 mục từ vựng, 2 câu ví dụ, ngữ pháp và hội thoại nghe hiểu; tổng cộng 500 lượt từ (470 từ/cụm từ khác nhau), 50 câu ví dụ và 25 hội thoại. Từ vựng là lựa chọn bổ trợ tự biên soạn, không phải danh sách nguyên bản hoặc đầy đủ của sách. Chủ đề gồm giới thiệu, chỉ định, địa điểm, thời gian, đi lại, hoạt động, trao nhận, tính từ, lý do, tồn tại, đếm, so sánh, mong muốn, các thể động từ, khả năng, kinh nghiệm, thể thường và điều kiện. Đây là tài liệu sơ cấp bổ trợ, không khẳng định bao phủ toàn bộ đề thi N5 hoặc thay thế sách.
 
 Nội dung này là bản biên soạn riêng, **không phải toàn bộ nội dung hoặc bản sao Minna no Nihongo**. Không kèm bản thu từ giáo trình. Thông tin và tài liệu chính thức của nhà xuất bản: https://www.3anet.co.jp/np/books/2300/ .
 
@@ -41,9 +41,9 @@ Nội dung này là bản biên soạn riêng, **không phải toàn bộ nội 
 - Hội thoại có thể nghe toàn bộ hoặc từng lượt; lời thoại, bản dịch và đáp án nghe được ẩn trong các mục mở rộng.
 - Chọn tốc độ 0.7×, 0.85× hoặc 1×; dùng **Dừng nghe** để hủy phát.
 - Cần trình duyệt hỗ trợ Web Speech và có giọng tiếng Nhật. Một số giọng cần mạng. Chất lượng và ngữ điệu phụ thuộc thiết bị; đây không phải bản thu của người bản ngữ. Nếu không có giọng Nhật, app hướng dẫn cài giọng và vẫn cho học bằng văn bản.
-- Chọn **Kho kiến thức chia nhỏ** để dùng toàn bộ 873 mục, hiện chia thành 93 bài. Tiến độ 81 bài cũ được giữ theo mã mục học.
+- Chọn **Kho kiến thức chia nhỏ** để dùng toàn bộ 1.370 mục, hiện chia thành 142 bài. Tiến độ 81 bài cũ được giữ theo mã mục học.
 
-`build_course.py` là nguồn nội dung khóa học; `audio.js` quản lý giọng đọc. Tạo lại dữ liệu bằng `python3 build_data.py`. Kiểm tra logic bằng `node tests/check.cjs` (mô phỏng DOM và speech API; không thay thế kiểm thử âm thanh trên thiết bị thật).
+`build_course.py` chứa nội dung gốc; `course_sequence.py` tổ chức tiến trình 25 bài và `course_vocabulary.py` chứa từ vựng theo chủ điểm; `audio.js` quản lý giọng đọc. Tạo lại dữ liệu bằng `python3 build_data.py`. Kiểm tra logic bằng `node tests/check.cjs` (mô phỏng DOM và speech API; không thay thế kiểm thử âm thanh trên thiết bị thật).
 
 ## Dữ liệu theo cấp độ
 
@@ -56,4 +56,20 @@ Thêm file mới theo cùng schema (`schemaVersion`, `levels`, `categories`, `fo
 - `python3 -B build_data.py` chỉ tạo lại N5 và cập nhật danh sách, giữ nguyên các file cấp độ khác.
 - Có thể nạp thủ công một file cấp độ bằng **Nạp file cấp độ** khi học offline. File nạp thủ công chỉ tồn tại trong phiên hiện tại; tải lại dữ liệu gốc sẽ lấy lại danh sách file của dự án.
 
-Kiểm tra: `node tests/check.cjs` và `python3 -B tests/test_catalog.py`.
+Kiểm tra: `node tests/check.cjs`, `python3 -B tests/test_catalog.py` và `python3 -B tests/test_course.py`.
+
+### Tiến trình khóa học
+
+Bài 1–14 lần lượt học giới thiệu, chỉ định, địa điểm, giờ, đi lại, hoạt động, công cụ/trao nhận, tính từ, sở thích/lý do, tồn tại, số lượng, so sánh, mong muốn và thể て. Bài 15–25 tách riêng cho phép/trạng thái, nối hành động, thể ない, thể từ điển, thể た, thể thường, ý kiến, bổ nghĩa danh từ, thời điểm/chỉ đường, trao nhận giúp đỡ và điều kiện.
+
+Tham khảo cấu trúc 25 bài và thông tin giáo trình từ nhà xuất bản: https://plus.3anet.co.jp/mnc/contents/ . Nội dung bổ trợ trong app không có nghĩa là đã bao phủ toàn bộ khoảng 1.000 từ của giáo trình.
+
+Phần từ vựng nằm trước ngữ pháp; có liên kết nhảy nhanh đến từ vựng, ngữ pháp, câu ví dụ và hội thoại. Lượt luyện tổng hợp có 30 câu: 20 từ, 2 câu ví dụ và 8 câu nghĩa/cách đọc Kanji. Nút luyện riêng Kanji có 8 câu và không đánh dấu hoàn thành toàn bài.
+
+Khóa 25 bài dùng mã hoàn thành mới vì nội dung và cách chia bài đã thay đổi. Tiến độ trả lời câu hỏi cũ và kho kiến thức vẫn được giữ, nhưng các bài mở rộng không tự đánh dấu hoàn thành từ khóa 20 bài trước.
+
+### Kanji và bố cục bài học
+
+Mỗi bài có 4 Kanji chọn từ từ vựng của chính bài đó, tổng 100 lượt học với 94 chữ khác nhau. Tab Kanji có nghĩa, âm On/Kun thường gặp và tối đa 2 từ ví dụ kèm nút nghe. Danh sách là phần bổ trợ theo từ vựng, không phải phân bố Kanji chính thức của giáo trình hoặc cam kết các chữ đều thuộc N5. `course_kanji.py` là nguồn dữ liệu này.
+
+Bài học dùng 5 tab: Từ vựng, Kanji, Ngữ pháp, Câu ví dụ, Nghe hội thoại. Chỉ hiển thị nội dung tab đang chọn. Từ vựng phân trang 8 mục trên màn hình lớn, 4 mục trên màn hình nhỏ; Kanji cũng phân trang trên màn hình nhỏ. Màn hình rộng dùng tối đa 4 cột thẻ, phần ngữ pháp và hội thoại dùng 2 cột. Có thể chuyển tab bằng phím mũi tên, Home và End. Thiết lập bài học được thu gọn khi học hằng ngày; bấm tiêu đề để mở và đổi cấp độ/chế độ.

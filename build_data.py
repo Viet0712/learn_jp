@@ -538,6 +538,8 @@ data={'schemaVersion':1,'title':{'vi':'Tiếng Nhật mỗi ngày','en':'Japanes
 from build_course import build_course
 data['courseLessons'], course_items = build_course()
 data['items'].extend(course_items)
+from course_kanji import add_course_kanji
+add_course_kanji(data)
 data_dir = Path(__file__).with_name('data')
 data_dir.mkdir(exist_ok=True)
 (data_dir / 'N5.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
